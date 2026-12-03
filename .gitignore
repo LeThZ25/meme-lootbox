@@ -1,0 +1,15 @@
+# Local browser checks and generated screenshots
+.ui-check/
+node_modules/
+
+# Deployment archives
+*.zip
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.netlify/
+.wrangler/
+.DS_Store
+Thumbs.db
