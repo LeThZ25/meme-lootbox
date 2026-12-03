@@ -1,6 +1,7 @@
 class AudioEngine {
   constructor() {
     this.ctx = null;
+    this.active = new Set();
     this.muted = false;
     this.volume = .35;
     this.master = null;
@@ -42,9 +43,16 @@ class AudioEngine {
       gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
       osc.connect(gain);
       gain.connect(this.master);
+      this.active.add(osc);
+      osc.onended=()=>{this.active.delete(osc);osc.disconnect();gain.disconnect();};
       osc.start(now);
       osc.stop(now + duration + 0.02);
     } catch (_) {}
+  }
+
+  stopAll() {
+    for(const osc of this.active){try{osc.stop();}catch{}}
+    this.active.clear();
   }
 
   playTap(step) {

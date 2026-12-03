@@ -54,3 +54,10 @@ Video tự phát khi mở/xem thẻ, chỉ có một player hiện hành; chưa 
 Không đóng gói bản sao video/âm thanh YouTube. Thumbnail và player phụ thuộc nguồn, có thể bị chặn nhúng hoặc giới hạn khu vực. Luôn có liên kết mở nguồn và Canvas dự phòng khi ảnh lỗi. `assets/memes/loading.webm` cùng poster SVG là minh họa gốc của dự án.
 
 Kiểm tra: scripts/validate.mjs bảo đảm mọi thẻ có media và context. `.ui-check/check.cjs` kiểm tra luồng chơi; `.ui-check/autoplay.cjs` kiểm tra autoplay, âm lượng, mô phỏng chặn tự phát, lỗi player, dọn player, lưu tùy chọn, reduced motion và video local. Player bên ngoài được mock trong kiểm tra tự động; kiểm tra website thật bổ sung cho luồng phát video.
+
+
+## Đoạn meme ngắn và âm hiệu tức thì
+
+Chọn thẻ phát âm hiệu ngắn ngay lập tức; Rickroll, Coffin Dance và các thẻ gốc dùng lại score trong AudioEngine như bản cũ. Nút Nghe lại âm hiệu luôn có sẵn. Chỉ sau 1,9 giây mới phát video tự động, tránh player làm mất âm hiệu. Meme ảnh hoặc clip phân tích nguồn gốc giữ ảnh tĩnh cùng âm hiệu, vẫn có nút xem đoạn video nếu muốn.
+
+Mỗi media có clip.start / clip.end, giới hạn tối đa 15 giây (phần lớn 8 giây). Rickroll dùng 43–55s, Epic Sax Guy 42–54s, Crab Rave 60–72s; Emotional Damage đã đổi sang nguồn 6 giây. Trình phát truyền start/end và theo dõi vị trí bằng API để dừng, bỏ player khi đến cuối đoạn, không tự lặp. Mốc cho các clip khác có thể điều chỉnh riêng trong js/meme-media.js; mốc mặc định là phần đầu 8 giây, chưa được xem duyệt thủ công toàn bộ. Liên kết nguồn vẫn mở bản đầy đủ.

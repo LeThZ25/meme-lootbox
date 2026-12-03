@@ -69,7 +69,11 @@ const writeStorage = (key, value) => { try { localStorage.setItem(key, JSON.stri
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 let motionOff = motionPreference.matches;
 document.documentElement.dataset.motion = motionOff ? 'off' : 'on';
-const mediaViewer = new MediaViewer(audio);
+const mediaViewer = new MediaViewer(audio, meme => {
+  audio.stopAll();
+  if(meme.rarity==='mythic' && meme.num>24)playMythic(audio,meme.id);
+  else audio.playMemeSound(meme.sound);
+});
 // State
 let taps = 0;
 let unlockedIds = new Set((Array.isArray(readStorage(STORAGE_KEY, [])) ? readStorage(STORAGE_KEY, []) : []).filter(id => MEMES.some(m => m.id === id)));
@@ -177,7 +181,7 @@ function revealMeme(meme, withExplosion = true) {
     confetti.burst(rInfo.color);
   }
 
-  if(meme.rarity==='mythic') playMythic(audio,meme.id); else audio.playMemeSound(meme.sound);
+
   memeCard.dataset.mythic = String(meme.rarity==='mythic');
   if(withExplosion && meme.rarity==='mythic' && !motionOff) {
     const explosion=document.createElement('div');explosion.className='mythic-explosion';explosion.setAttribute('aria-hidden','true');
@@ -193,7 +197,7 @@ function revealMeme(meme, withExplosion = true) {
   memeTitle.textContent = `${meme.emoji} ${meme.title}`;
   memeDesc.textContent = meme.desc;
   clipLink.href = MEME_MEDIA[meme.id]?.sourceUrl || meme.url;
-  clipLink.textContent = MEME_MEDIA[meme.id]?.localVideo ? "↗ Mở video" : MEME_MEDIA[meme.id] ? "↗ Xem trên YouTube" : "🎬 Tìm / xem clip";
+  clipLink.textContent = MEME_MEDIA[meme.id]?.localVideo ? "↗ Mở video" : MEME_MEDIA[meme.id] ? "↗ Xem bản đầy đủ" : "🎬 Tìm / xem clip";
 
   chestStageView.classList.remove("active");
   revealStageView.classList.add("active");

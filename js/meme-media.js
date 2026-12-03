@@ -1,4 +1,4 @@
-// Source-hosted references plus one original local animation.
+// Source references with bounded playback windows; photo memes keep their poster and signature sound.
 export const MEME_MEDIA = {
   "rick": {
     "videoId": "dQw4w9WgXcQ",
@@ -7,7 +7,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
     "credit": "Rick Astley",
     "sourceTitle": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 43,
+      "end": 55
+    },
+    "presentation": "video"
   },
   "coffin": {
     "videoId": "j9V78UbdzWI",
@@ -16,7 +21,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/j9V78UbdzWI/hqdefault.jpg",
     "credit": "DigiNeko",
     "sourceTitle": "Coffin Dance (Official Music Video HD)",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 18,
+      "end": 28
+    },
+    "presentation": "video"
   },
   "gigachad": {
     "videoId": "OVh0bMNSFss",
@@ -25,7 +35,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/OVh0bMNSFss/hqdefault.jpg",
     "credit": "g3ox_em",
     "sourceTitle": "g3ox_em - GigaChad Theme (Phonk House Version)",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "and-his-name-is": {
     "videoId": "5CB6-jeOc5Y",
@@ -34,7 +49,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/5CB6-jeOc5Y/hqdefault.jpg",
     "credit": "L28ET",
     "sourceTitle": "And his name is John Cena! [HD]",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 7
+    },
+    "presentation": "video"
   },
   "ultra-instinct": {
     "videoId": "nBc4U_R3yEY",
@@ -43,7 +63,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/nBc4U_R3yEY/hqdefault.jpg",
     "credit": "RoastedCurry",
     "sourceTitle": "Shaggy goes ultra instinct meme",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "shrek": {
     "videoId": "CwXOrWvPBPk",
@@ -52,7 +77,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/CwXOrWvPBPk/hqdefault.jpg",
     "credit": "Rotten Tomatoes Classic Trailers",
     "sourceTitle": "Shrek (2001) Trailer #1 | Movieclips Classic Trailers",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "all-star": {
     "videoId": "L_jWHffIx5E",
@@ -61,7 +91,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/L_jWHffIx5E/hqdefault.jpg",
     "credit": "SmashMouthVEVO",
     "sourceTitle": "Smash Mouth - All Star",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 35,
+      "end": 45
+    },
+    "presentation": "video"
   },
   "trololo": {
     "videoId": "oavMtUWDBTM",
@@ -70,7 +105,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/oavMtUWDBTM/hqdefault.jpg",
     "credit": "RealPapaPit",
     "sourceTitle": "Mr. Trololo original upload",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 20,
+      "end": 30
+    },
+    "presentation": "video"
   },
   "numa-numa": {
     "videoId": "Cqd1Gvq-RBY",
@@ -79,7 +119,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/Cqd1Gvq-RBY/hqdefault.jpg",
     "credit": "Gary Brolsma",
     "sourceTitle": "Numa Numa",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 8,
+      "end": 18
+    },
+    "presentation": "video"
   },
   "chocolate-rain": {
     "videoId": "EwTZ2xpQwpA",
@@ -88,7 +133,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/EwTZ2xpQwpA/hqdefault.jpg",
     "credit": "TayZonday",
     "sourceTitle": "\"Chocolate Rain\" Original Song by Tay Zonday",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 8,
+      "end": 18
+    },
+    "presentation": "video"
   },
   "sandstorm": {
     "videoId": "y6120QOlsfU",
@@ -97,7 +147,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/y6120QOlsfU/hqdefault.jpg",
     "credit": "Darude",
     "sourceTitle": "Darude - Sandstorm",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 49,
+      "end": 59
+    },
+    "presentation": "video"
   },
   "shooting-stars": {
     "videoId": "BAdLRRbzOv4",
@@ -106,7 +161,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/BAdLRRbzOv4/hqdefault.jpg",
     "credit": "Bag Raiders",
     "sourceTitle": "Bag Raiders – Shooting Stars (Official HD Music Video)",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 20,
+      "end": 30
+    },
+    "presentation": "video"
   },
   "deja-vu": {
     "videoId": "dv13gl0a-FA",
@@ -115,7 +175,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/dv13gl0a-FA/hqdefault.jpg",
     "credit": "Pretty ok",
     "sourceTitle": "Initial D - Deja Vu",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 63,
+      "end": 73
+    },
+    "presentation": "video"
   },
   "running-nineties": {
     "videoId": "_Yq4xXEf6dw",
@@ -124,7 +189,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/_Yq4xXEf6dw/hqdefault.jpg",
     "credit": "avex",
     "sourceTitle": "MAX COVERI / RUNNING IN THE 90's【Official Lyric Video】",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 55,
+      "end": 65
+    },
+    "presentation": "video"
   },
   "wide-putin": {
     "videoId": "Wl959QnD3lM",
@@ -133,7 +203,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/Wl959QnD3lM/hqdefault.jpg",
     "credit": "Will",
     "sourceTitle": "Wide Putin walking but he's always in frame (full version)",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "ricardo": {
     "videoId": "4mdQ-h0TWT4",
@@ -142,7 +217,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/4mdQ-h0TWT4/hqdefault.jpg",
     "credit": "Know Your Meme",
     "sourceTitle": "Who is Ricardo Milos and Why Was He Dancing Across Internet? Ricardo Milos Dancing Meme Explained",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "sax-guy": {
     "videoId": "pHXDMe6QV-U",
@@ -151,7 +231,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/pHXDMe6QV-U/hqdefault.jpg",
     "credit": "Eurovision Song Contest",
     "sourceTitle": "Sunstroke Project & Olia Tira - Run Away | Moldova 🇲🇩 (Epic Sax Guy) | Grand Final | Eurovision 2010",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 42,
+      "end": 54
+    },
+    "presentation": "video"
   },
   "crab-rave": {
     "videoId": "LDU_Txk06tM",
@@ -160,7 +245,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/LDU_Txk06tM/hqdefault.jpg",
     "credit": "Monstercat Instinct",
     "sourceTitle": "Noisestorm - Crab Rave [Monstercat Release]",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 60,
+      "end": 72
+    },
+    "presentation": "video"
   },
   "peanut-butter": {
     "videoId": "s8MDNFaGfT4",
@@ -169,7 +259,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/s8MDNFaGfT4/hqdefault.jpg",
     "credit": "mycreed",
     "sourceTitle": "It's Peanut Butter Jelly Time!!!",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "badger-badger": {
     "videoId": "EIyixC9NsLI",
@@ -178,7 +273,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/EIyixC9NsLI/hqdefault.jpg",
     "credit": "Weebl's Stuff",
     "sourceTitle": "Badgers : animated music video : MrWeebl",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "dramatic-look": {
     "videoId": "y8Kyi0WNg40",
@@ -187,7 +287,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/y8Kyi0WNg40/hqdefault.jpg",
     "credit": "magnets99",
     "sourceTitle": "Dramatic Look",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 5
+    },
+    "presentation": "video"
   },
   "leroy-jenkins": {
     "videoId": "mLyOj_QD4a4",
@@ -196,7 +301,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/mLyOj_QD4a4/hqdefault.jpg",
     "credit": "J Jonah Jameson",
     "sourceTitle": "Leeroy Jenkins HD 1080p",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "over-nine-thousand": {
     "videoId": "SiMHTK15Pik",
@@ -205,7 +315,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/SiMHTK15Pik/hqdefault.jpg",
     "credit": "chowderrockz",
     "sourceTitle": "Its Over 9000!!! [Original Video and Audio]",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "omae-wa": {
     "videoId": "dNQs_Bef_V8",
@@ -214,7 +329,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/dNQs_Bef_V8/hqdefault.jpg",
     "credit": "Taescuro.",
     "sourceTitle": "Omae wa mou shindeiru Original",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "za-warudo": {
     "videoId": "7ePWNmLP0Z0",
@@ -223,7 +343,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/7ePWNmLP0Z0/hqdefault.jpg",
     "credit": "idiotindustries",
     "sourceTitle": "ZA WARUDO",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "gold-experience": {
     "videoId": "WC_mHIBCHDo",
@@ -232,7 +357,12 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/WC_mHIBCHDo/hqdefault.jpg",
     "credit": "Satô Benkei",
     "sourceTitle": "This is the power of Gold Experience Requiem",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "mission-passed": {
     "videoId": "7lsdJDiJ0QE",
@@ -241,17 +371,27 @@ export const MEME_MEDIA = {
     "poster": "https://i.ytimg.com/vi/7lsdJDiJ0QE/hqdefault.jpg",
     "credit": "Volix21",
     "sourceTitle": "GTA San Andreas - Mission passed sound",
-    "verified": "2026-12-03"
+    "verified": "2026-12-03",
+    "clip": {
+      "start": 0,
+      "end": 6
+    },
+    "presentation": "video"
   },
   "emotional": {
-    "videoId": "miD_TWmdGIY",
+    "videoId": "iTYrRc-Xsk4",
     "explanation": "Steven He hét lên sau một cú sốc tinh thần. Dùng khi một câu nói chạm đúng điểm yếu hoặc gây tổn thương hài hước.",
-    "sourceUrl": "https://www.youtube.com/watch?v=miD_TWmdGIY",
-    "poster": "https://i.ytimg.com/vi/miD_TWmdGIY/hqdefault.jpg",
-    "credit": "Steven He",
-    "sourceTitle": "When \"Asian\" Is a Difficulty Mode",
+    "sourceUrl": "https://www.youtube.com/watch?v=iTYrRc-Xsk4",
+    "poster": "https://i.ytimg.com/vi/iTYrRc-Xsk4/hqdefault.jpg",
+    "credit": "R&F TV",
+    "sourceTitle": "Emotional Damage Original video",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 6
+    },
+    "presentation": "video"
   },
   "tobecontinued": {
     "videoId": "bLGHyr4U11c",
@@ -261,7 +401,12 @@ export const MEME_MEDIA = {
     "credit": "Meme Fountain",
     "sourceTitle": "Roundabout - Jojo's Bizarre Adventure Ending Song - To Be Continued - Green Screen - Meme Source",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "weide": {
     "videoId": "yW5me_l9FL4",
@@ -271,7 +416,12 @@ export const MEME_MEDIA = {
     "credit": "Marcelo Guedes",
     "sourceTitle": "Directed by Robert B. Weide",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "concaidit": {
     "videoId": "zhUfUcZbj5k",
@@ -281,7 +431,12 @@ export const MEME_MEDIA = {
     "credit": "Tiến Bịp ",
     "sourceTitle": "Tiến Bịp Meme \"Còn Cái Nịt\" Viral Một Thời - Nhặt Được Ví Rơi Có Nên Lấy Tiền",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "colam": {
     "videoId": "YA6LmJNLEw0",
@@ -291,7 +446,12 @@ export const MEME_MEDIA = {
     "credit": "Cương Vlogs",
     "sourceTitle": "🔴CÓ LÀM THÌ MỚI CÓ ĂN,NHỮNG CÂU NÓI DẠY ĐỜI CỰC CHẤT CỦA HUẤN HOA HỒNG",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "maxwell": {
     "videoId": "rXh8Hvo7gfs",
@@ -301,7 +461,12 @@ export const MEME_MEDIA = {
     "credit": "Venison",
     "sourceTitle": "Maxwell the Cat green screen (spin+dance)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "nyan": {
     "videoId": "yKp6KAdKr6c",
@@ -311,7 +476,12 @@ export const MEME_MEDIA = {
     "credit": "Ar Mobiile Vn",
     "sourceTitle": "Nyan Cat original! Chú Mèo Cầu Vồng",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "bonk": {
     "videoId": "-tIRDJIG2Go",
@@ -321,7 +491,12 @@ export const MEME_MEDIA = {
     "credit": "justmespeedy",
     "sourceTitle": "Nestle Crunch - Cheems Bonk meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "xp_error": {
     "videoId": "22z31vdqnWI",
@@ -331,7 +506,12 @@ export const MEME_MEDIA = {
     "credit": "P€pperMCGamer$ Ch. PmgTeam / 低レイヤ開発 - システムプログラミング",
     "sourceTitle": "Super windows error meme (Download In Description!)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "stonks": {
     "videoId": "8E1M8f3PYQ8",
@@ -341,7 +521,12 @@ export const MEME_MEDIA = {
     "credit": "Timotainment",
     "sourceTitle": "Stonks",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "toctruong": {
     "videoId": "mogqFkTVUZc",
@@ -351,7 +536,12 @@ export const MEME_MEDIA = {
     "credit": "Ayden vũ",
     "sourceTitle": "Độ Mixi - Lươn Thanh Độ",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "pikachu": {
     "videoId": "8LiiV7zACbI",
@@ -361,7 +551,12 @@ export const MEME_MEDIA = {
     "credit": "That Meme Moment",
     "sourceTitle": "Surprised Pikachu | Meme Origin | S1 - Indigo League (1997) | E10 - Bulbasaur and the Hidden Village",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "galaxy_brain": {
     "videoId": "DmH6YPWhaDY",
@@ -371,7 +566,12 @@ export const MEME_MEDIA = {
     "credit": "chromastone10",
     "sourceTitle": "Galaxy Brain meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "woman_cat": {
     "videoId": "zuscZH7sBfw",
@@ -381,7 +581,12 @@ export const MEME_MEDIA = {
     "credit": "BuzzFeedVideo",
     "sourceTitle": "I Accidentally Became a Meme: Woman Yelling at a Cat",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "drake": {
     "videoId": "uxpDa-c-4Mc",
@@ -391,7 +596,12 @@ export const MEME_MEDIA = {
     "credit": "DrakeVEVO",
     "sourceTitle": "Drake - Hotline Bling",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "kermit": {
     "videoId": "GKZuDDSYWxo",
@@ -401,7 +611,12 @@ export const MEME_MEDIA = {
     "credit": "Kermit the Frog in None of My Business",
     "sourceTitle": "Kermit the Frog in None of My Business (NEW SERIES) AD",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "this_is_fine": {
     "videoId": "0oBx7Jg4m-o",
@@ -411,7 +626,12 @@ export const MEME_MEDIA = {
     "credit": "Adult Swim IDs",
     "sourceTitle": "This is Fine",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "sad_cat": {
     "videoId": "nPLrg26wyJg",
@@ -421,7 +641,12 @@ export const MEME_MEDIA = {
     "credit": "keanu Reeves",
     "sourceTitle": "Thumbs up crying cat the meme....",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "doge": {
     "videoId": "Yj7ja6BANLM",
@@ -431,7 +656,12 @@ export const MEME_MEDIA = {
     "credit": "Behind The Meme",
     "sourceTitle": "What is doge? The history and origin of the dog meme explained",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "pablo": {
     "videoId": "ArMBaiw0uBM",
@@ -441,7 +671,12 @@ export const MEME_MEDIA = {
     "credit": "Nub4Lyfe",
     "sourceTitle": "Waiting Pablo meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "archive-129": {
     "videoId": "q0RUODt31Cs",
@@ -451,7 +686,12 @@ export const MEME_MEDIA = {
     "credit": "Clot",
     "sourceTitle": "\"This is cinema, roll the credits already\" 🫩",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-130": {
     "videoId": "5uqPJNccHps",
@@ -461,7 +701,12 @@ export const MEME_MEDIA = {
     "credit": "MegaBen",
     "sourceTitle": "chipi chipi chapa chapa + All memes version",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-131": {
     "videoId": "gN5iWRsykcI",
@@ -471,7 +716,12 @@ export const MEME_MEDIA = {
     "credit": "Meme Addict",
     "sourceTitle": "Left Shark Original HD",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-132": {
     "videoId": "PvB0kWs2IPQ",
@@ -481,7 +731,12 @@ export const MEME_MEDIA = {
     "credit": "桌勳",
     "sourceTitle": "Toast falling over",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-133": {
     "videoId": "Ct6BUPvE2sM",
@@ -491,7 +746,12 @@ export const MEME_MEDIA = {
     "credit": "Ultra Records",
     "sourceTitle": "PIKOTARO - PPAP (Pen Pineapple Apple Pen) (Long Version) (Official Video) [Ultra Records]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-134": {
     "videoId": "jofNR_WkoCE",
@@ -501,7 +761,12 @@ export const MEME_MEDIA = {
     "credit": "TVNorge",
     "sourceTitle": "Ylvis - The Fox (What Does The Fox Say?) [Official music video HD]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 40,
+      "end": 50
+    },
+    "presentation": "video"
   },
   "archive-135": {
     "videoId": "SIaFtAKnqBU",
@@ -511,7 +776,12 @@ export const MEME_MEDIA = {
     "credit": "AjQ2891",
     "sourceTitle": "The Screaming Sheep (Original Upload)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-136": {
     "videoId": "dvA-mimf2yg",
@@ -521,7 +791,12 @@ export const MEME_MEDIA = {
     "credit": "Lucy Gill",
     "sourceTitle": "Captain Phillips - \"I AM THE CAPTAIN NOW\"",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-137": {
     "videoId": "Izis63rPauc",
@@ -531,7 +806,12 @@ export const MEME_MEDIA = {
     "credit": "MrAirsoft802",
     "sourceTitle": "Ice Age 4 Sid Salty!",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-138": {
     "videoId": "Gk9ylRo2990",
@@ -541,7 +821,12 @@ export const MEME_MEDIA = {
     "credit": "BulGarne",
     "sourceTitle": "The Origin of the \"Recorded With A Potato\" Meme (potato quality)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-139": {
     "videoId": "ItslhqqbOqA",
@@ -551,7 +836,12 @@ export const MEME_MEDIA = {
     "credit": "Steve",
     "sourceTitle": "Mini Duolingo (all episodes)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-140": {
     "videoId": "LlG9yYW6Bi8",
@@ -561,7 +851,12 @@ export const MEME_MEDIA = {
     "credit": "jacsejka",
     "sourceTitle": "Dancing Baby Screensaver. 1996 (original music)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-141": {
     "videoId": "KtKaDQ_p3i4",
@@ -571,7 +866,12 @@ export const MEME_MEDIA = {
     "credit": "lagrafx",
     "sourceTitle": "Katy Perry  'Dancing Backpack Kid' SNL",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-142": {
     "videoId": "kJIOEQ7hAb4",
@@ -581,7 +881,12 @@ export const MEME_MEDIA = {
     "credit": "Any Sound Effects",
     "sourceTitle": "Let Him Cook - Sound Effect",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-143": {
     "videoId": "NjLZwKgwnsg",
@@ -591,7 +896,12 @@ export const MEME_MEDIA = {
     "credit": "random marshin",
     "sourceTitle": "Hold up, Let him cook (animation)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-144": {
     "videoId": "UaRs8c9-GBM",
@@ -601,7 +911,12 @@ export const MEME_MEDIA = {
     "credit": "Santi el Payaso",
     "sourceTitle": "Chef kiss meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-145": {
     "videoId": "BGCCMXUXue0",
@@ -611,7 +926,12 @@ export const MEME_MEDIA = {
     "credit": "Loge",
     "sourceTitle": "go back I want to be monke",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-146": {
     "videoId": "ZImoxf14J8k",
@@ -621,7 +941,12 @@ export const MEME_MEDIA = {
     "credit": "Meta-Paradigm Shift",
     "sourceTitle": "Ants carrying cricket RIP MEME",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-147": {
     "videoId": "UYcYr8dKMGc",
@@ -631,7 +956,12 @@ export const MEME_MEDIA = {
     "credit": "Meme Theif",
     "sourceTitle": "Seal of approval",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-148": {
     "videoId": "5jGWMtEhS1c",
@@ -641,7 +971,12 @@ export const MEME_MEDIA = {
     "credit": "Pixar Parker",
     "sourceTitle": "NEW HOPPERS SNEAK PEAK (Elio post credit scene)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-149": {
     "videoId": "Iv_fjPnEd84",
@@ -651,7 +986,12 @@ export const MEME_MEDIA = {
     "credit": "Freddie Sloan",
     "sourceTitle": "I CAST EXTREMELY SLOW INTERNET (dank meme)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-150": {
     "videoId": "2apVwq-pX9E",
@@ -661,7 +1001,12 @@ export const MEME_MEDIA = {
     "credit": "Kyle Piira",
     "sourceTitle": "Bot Plays Chrome Dinosaur Game (Almost 1 Million Score)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-151": {
     "videoId": "QKFTZT13LNE",
@@ -671,7 +1016,12 @@ export const MEME_MEDIA = {
     "credit": "Wunkolo",
     "sourceTitle": "cookie.avi",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-152": {
     "videoId": "vbodG0umxag",
@@ -681,7 +1031,12 @@ export const MEME_MEDIA = {
     "credit": "BigTimeshub",
     "sourceTitle": "Ice Cold Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-153": {
     "videoId": "oDEbz3gbTCM",
@@ -691,7 +1046,12 @@ export const MEME_MEDIA = {
     "credit": "Der Dude",
     "sourceTitle": "Awkward silence meme | Daily Meme #18 | Der Dude",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-154": {
     "videoId": "d0hueVqfRE8",
@@ -701,7 +1061,12 @@ export const MEME_MEDIA = {
     "credit": "billy",
     "sourceTitle": "The Science Behind Main Character Syndrome",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "archive-155": {
     "videoId": "fg9AcpkpRQg",
@@ -711,7 +1076,12 @@ export const MEME_MEDIA = {
     "credit": "ChubbyBabyBlueMilk",
     "sourceTitle": "spill da tea (meme)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-156": {
     "videoId": "VdrEIGeDY2Q",
@@ -721,7 +1091,12 @@ export const MEME_MEDIA = {
     "credit": "Red Imposter Gamer",
     "sourceTitle": "Yas queen slay, slay, slay YOUR ENEMIES.",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-157": {
     "videoId": "NhmhT0cKhws",
@@ -731,7 +1106,12 @@ export const MEME_MEDIA = {
     "credit": "Teacute",
     "sourceTitle": "Những meme chỉ lọ vương mới hiểu :",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-158": {
     "videoId": "BDlzPUdbnwg",
@@ -741,7 +1121,12 @@ export const MEME_MEDIA = {
     "credit": "Mystery Box Meme",
     "sourceTitle": "Mystery Box Meme #44",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-159": {
     "videoId": "BFeP4oHOLTE",
@@ -751,7 +1136,12 @@ export const MEME_MEDIA = {
     "credit": "WaterSheep_",
     "sourceTitle": "QUACKKKK!!!!!!",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-160": {
     "videoId": "haJfJAwpViI",
@@ -761,7 +1151,12 @@ export const MEME_MEDIA = {
     "credit": "Fish Spinning",
     "sourceTitle": "Fish Spinning",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-161": {
     "videoId": "2TXOMPTemII",
@@ -771,7 +1166,12 @@ export const MEME_MEDIA = {
     "credit": "Memey is a word",
     "sourceTitle": "pizza time",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-162": {
     "videoId": "JhvZ2CTbjcg",
@@ -781,7 +1181,12 @@ export const MEME_MEDIA = {
     "credit": "LightningBolt",
     "sourceTitle": "The First Black Hole Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-163": {
     "videoId": "95DMdvSw_xs",
@@ -791,7 +1196,12 @@ export const MEME_MEDIA = {
     "credit": "Yunimations",
     "sourceTitle": "GG, Skill issue",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-164": {
     "videoId": "chn0ggv9TdY",
@@ -801,7 +1211,12 @@ export const MEME_MEDIA = {
     "credit": "Phoenix Gaming",
     "sourceTitle": "If You Design A Quest - Discord Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-165": {
     "videoId": "i4Hhz7TBPN4",
@@ -811,7 +1226,12 @@ export const MEME_MEDIA = {
     "credit": "Dumbas",
     "sourceTitle": "Task Failed Successfully Memes",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-166": {
     "videoId": "zVkL0ZUirao",
@@ -821,7 +1241,12 @@ export const MEME_MEDIA = {
     "credit": "Mortimer_YT",
     "sourceTitle": "Furry XD Meme [Touch grass]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-167": {
     "videoId": "5PlQx3DRpzc",
@@ -831,7 +1256,12 @@ export const MEME_MEDIA = {
     "credit": "depufull",
     "sourceTitle": "It's a new day",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "archive-168": {
     "videoId": "E6N2IhE1Cuc",
@@ -841,7 +1271,12 @@ export const MEME_MEDIA = {
     "credit": "MemeVerse Origin",
     "sourceTitle": "I See This As An Absolute Win | Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "disaster-girl": {
     "videoId": "j_y88KAPKW0",
@@ -851,7 +1286,12 @@ export const MEME_MEDIA = {
     "credit": "BuzzFeedVideo",
     "sourceTitle": "I Accidentally Became A Meme: Disaster Girl",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "distracted-boyfriend": {
     "videoId": "lf5AnhPZY7A",
@@ -861,7 +1301,12 @@ export const MEME_MEDIA = {
     "credit": "Know Your Meme",
     "sourceTitle": "How 'Distracted Boyfriend' Has Outlived Almost Any Other Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "success-kid": {
     "videoId": "umW4koJU3e0",
@@ -871,7 +1316,12 @@ export const MEME_MEDIA = {
     "credit": "BuzzFeedVideo",
     "sourceTitle": "I Accidentally Became A Meme: Success Kid",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "bad-luck-brian": {
     "videoId": "G48Y-qS68Fs",
@@ -881,7 +1331,12 @@ export const MEME_MEDIA = {
     "credit": "BuzzFeedVideo",
     "sourceTitle": "I Accidentally Became A Meme: Bad Luck Brian",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "hide-pain": {
     "videoId": "a3WnvDtDD2M",
@@ -891,7 +1346,12 @@ export const MEME_MEDIA = {
     "credit": "BuzzFeedVideo",
     "sourceTitle": "I Accidentally Became A Meme: Hide The Pain Harold",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "roll-safe": {
     "videoId": "8gKbraVbGyQ",
@@ -901,7 +1361,12 @@ export const MEME_MEDIA = {
     "credit": "The Fonz",
     "sourceTitle": "Roll Safe ORIGINAL Black guy points finger at forehead meme (Funny)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "expanding-brain": {
     "videoId": "CWExUQcTxB8",
@@ -911,7 +1376,12 @@ export const MEME_MEDIA = {
     "credit": "BLASTXRMANE",
     "sourceTitle": "Galaxy Brain Meme | Remastered [1080p60]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "two-buttons": {
     "videoId": "SK9YpwF7ImM",
@@ -921,7 +1391,12 @@ export const MEME_MEDIA = {
     "credit": "Just Want Life To Be Funny",
     "sourceTitle": "Sweaty gamer meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "change-mind": {
     "videoId": "VtevicENGjk",
@@ -931,7 +1406,12 @@ export const MEME_MEDIA = {
     "credit": "Covfefe TV",
     "sourceTitle": "Change my mind memes(Steven Crowder memes)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "is-pigeon": {
     "videoId": "6cJSFhe3wno",
@@ -941,7 +1421,12 @@ export const MEME_MEDIA = {
     "credit": "DBZFan30",
     "sourceTitle": "Is This a Pigeon? (Original clip with English subtitles)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "always-has-been": {
     "videoId": "SYNfJMrBpe4",
@@ -951,7 +1436,12 @@ export const MEME_MEDIA = {
     "credit": "Jonkari P",
     "sourceTitle": "Always has been",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "uno-reverse": {
     "videoId": "LqTqd582K7k",
@@ -961,7 +1451,12 @@ export const MEME_MEDIA = {
     "credit": "Your Favorite Martian",
     "sourceTitle": "Your Favorite Martian - Uno Reverse (feat. Cartoon Wax)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "no-u": {
     "videoId": "uBbwZCRIILM",
@@ -971,7 +1466,12 @@ export const MEME_MEDIA = {
     "credit": "narpy",
     "sourceTitle": "no u",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "press-f": {
     "videoId": "TtMzTGfs-fc",
@@ -981,7 +1481,12 @@ export const MEME_MEDIA = {
     "credit": "Cumcrete",
     "sourceTitle": "press f to pay respects",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "surprised-patrick": {
     "videoId": "RN5x94MkxGc",
@@ -991,7 +1496,12 @@ export const MEME_MEDIA = {
     "credit": "matttoka",
     "sourceTitle": "Best Of Surprised Patrick Star Gifs",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "sponge-mock": {
     "videoId": "s0Fx1bm9cQU",
@@ -1001,7 +1511,12 @@ export const MEME_MEDIA = {
     "credit": "Nicktoons",
     "sourceTitle": "sPoNgEbOb MoCkInG mEmE 🐔 | SpongeBob #shorts",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "handsome-squidward": {
     "videoId": "LJYmX9Extck",
@@ -1011,7 +1526,12 @@ export const MEME_MEDIA = {
     "credit": "Top Clips",
     "sourceTitle": "SpongeBob - Handsome Squidward",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "caveman": {
     "videoId": "izBo01nSDJw",
@@ -1021,7 +1541,12 @@ export const MEME_MEDIA = {
     "credit": "Toney1K",
     "sourceTitle": "The Original Caveman Spongebob Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "patrick-wallet": {
     "videoId": "g8k57NL7V54",
@@ -1031,7 +1556,12 @@ export const MEME_MEDIA = {
     "credit": "Patrick Star Official",
     "sourceTitle": "\"It's Not My Wallet\" 🤤 SpongeBob + Patrick Meet Man Ray | Full Scene",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "arthur-fist": {
     "videoId": "OyoquB1abBI",
@@ -1041,7 +1571,12 @@ export const MEME_MEDIA = {
     "credit": "Hello Hello 🍉",
     "sourceTitle": "I tOlD yOu NoT tO tOuCh It",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "evil-kermit": {
     "videoId": "eGXe2Gjg0xI",
@@ -1051,7 +1586,12 @@ export const MEME_MEDIA = {
     "credit": "tripleklaw",
     "sourceTitle": "Evil Kermit meme videos",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "sad-kermit": {
     "videoId": "n2Z1gELNq40",
@@ -1061,7 +1601,12 @@ export const MEME_MEDIA = {
     "credit": "DespicablePete",
     "sourceTitle": "sad kermit video ",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "pepe": {
     "videoId": "97akfYZv28I",
@@ -1071,7 +1616,12 @@ export const MEME_MEDIA = {
     "credit": "Ready Fictions",
     "sourceTitle": "Feels Good Man - OFFICIAL TRAILER",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "pepe-cry": {
     "videoId": "mYIjBUXf9qg",
@@ -1081,7 +1631,12 @@ export const MEME_MEDIA = {
     "credit": "Alluvion Flux",
     "sourceTitle": "Feels Bad Man - [Windows Meme Maker]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "pepe-cozy": {
     "videoId": "gAbi2_n8_Mw",
@@ -1091,7 +1646,12 @@ export const MEME_MEDIA = {
     "credit": "HeydoubleU",
     "sourceTitle": "Spending time without your favorite streamer - Peepo Animation",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "cat-jam": {
     "videoId": "NUYvbT6vTPs",
@@ -1101,7 +1661,12 @@ export const MEME_MEDIA = {
     "credit": "Bilal Göregen",
     "sourceTitle": "Cat Vibing To Ievan Polkka (Official Video HD) Cat Vibing To Music | Cat Vibing Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "bongo-cat": {
     "videoId": "EIXHFx5aNWY",
@@ -1111,7 +1676,12 @@ export const MEME_MEDIA = {
     "credit": "mattb",
     "sourceTitle": "CLEAN! BONGO CAT MEMES [SUPER FUNNY]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "pop-cat": {
     "videoId": "eD-d3S4YCKY",
@@ -1121,7 +1691,12 @@ export const MEME_MEDIA = {
     "credit": "Death By Meme",
     "sourceTitle": "Pop Cat Meme ORIGINAL",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "keyboard-cat": {
     "videoId": "J---aiyznGQ",
@@ -1131,7 +1706,12 @@ export const MEME_MEDIA = {
     "credit": "Keyboard Cat!",
     "sourceTitle": "Keyboard Cat! - THE ORIGINAL!",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "grumpy-cat": {
     "videoId": "INscMGmhmX4",
@@ -1141,7 +1721,12 @@ export const MEME_MEDIA = {
     "credit": "Real Grumpy Cat",
     "sourceTitle": "The Original Grumpy Cat!",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "banana-cat": {
     "videoId": "ug1Cg5NZctA",
@@ -1151,7 +1736,12 @@ export const MEME_MEDIA = {
     "credit": "Cat memes",
     "sourceTitle": "Banana cat screaming Green Screen Original Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "happy-cat": {
     "videoId": "NSU2hJ5wT08",
@@ -1161,7 +1751,12 @@ export const MEME_MEDIA = {
     "credit": "Yadro Green Screen ",
     "sourceTitle": "Green Screen Happy Happy Happy Cat Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "huh-cat": {
     "videoId": "6_fNGTGPuVs",
@@ -1171,7 +1766,12 @@ export const MEME_MEDIA = {
     "credit": "Yadro Green Screen ",
     "sourceTitle": "Huh Cat Meme Template",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "oiia-cat": {
     "videoId": "IxX_QHay02M",
@@ -1181,7 +1781,12 @@ export const MEME_MEDIA = {
     "credit": "W&W",
     "sourceTitle": "W&W - OIIA OIIA (Spinning Cat)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "el-gato": {
     "videoId": "L5HqG5o4HrI",
@@ -1191,7 +1796,12 @@ export const MEME_MEDIA = {
     "credit": "Kiwinator",
     "sourceTitle": "Suma says “EL GATO!!”",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "long-cat": {
     "videoId": "aWmRrfCrMPI",
@@ -1201,7 +1811,12 @@ export const MEME_MEDIA = {
     "credit": "TheDekalibrierer",
     "sourceTitle": "LongCat's Song [4K]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "ceiling-cat": {
     "videoId": "jnuDJOOtILA",
@@ -1211,7 +1826,12 @@ export const MEME_MEDIA = {
     "credit": "Regnorak",
     "sourceTitle": "Gw2 ceiling Cat Meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "business-cat": {
     "videoId": "qNhycX0XCJ0",
@@ -1221,7 +1841,12 @@ export const MEME_MEDIA = {
     "credit": "Weebl's Stuff",
     "sourceTitle": "Business Cat : animated music video : MrWeebl",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "side-eye-dog": {
     "videoId": "ihS4ke8Vxds",
@@ -1231,7 +1856,12 @@ export const MEME_MEDIA = {
     "credit": "fairy fun",
     "sourceTitle": "Bombastic side eye dog | high resolution 4k quality meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "walter": {
     "videoId": "u7H77ZDKHL8",
@@ -1241,7 +1871,12 @@ export const MEME_MEDIA = {
     "credit": "古崇秀",
     "sourceTitle": "bullterrier meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "swole-doge": {
     "videoId": "Ji-ZX4-8G8w",
@@ -1251,7 +1886,12 @@ export const MEME_MEDIA = {
     "credit": "Gigachad Orange",
     "sourceTitle": "Buff Doge vs Cheems Memes",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "confused-dog": {
     "videoId": "lFfxOVJl_lI",
@@ -1261,7 +1901,12 @@ export const MEME_MEDIA = {
     "credit": "Noirex",
     "sourceTitle": "Confused dog meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "capybara": {
     "videoId": "s9oQRKsROF8",
@@ -1271,7 +1916,12 @@ export const MEME_MEDIA = {
     "credit": "capybaross.",
     "sourceTitle": "ok i pull up capybara",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "pedro": {
     "videoId": "F2YpXC1itEE",
@@ -1281,7 +1931,12 @@ export const MEME_MEDIA = {
     "credit": "Henko Hallows",
     "sourceTitle": "Pedro Pedro Pedro - Racoon Meme Full Version",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "duck-dance": {
     "videoId": "_ccoZhuNlls",
@@ -1291,7 +1946,12 @@ export const MEME_MEDIA = {
     "credit": "Ruler of Wind",
     "sourceTitle": "Subaru Duck Dance - Hey Ya (Full)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "polish-cow": {
     "videoId": "OyDyOweu-PA",
@@ -1301,7 +1961,12 @@ export const MEME_MEDIA = {
     "credit": "tutatu",
     "sourceTitle": "Polish cow (English Lyrics Full Version)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "hamster": {
     "videoId": "y8Kyi0WNg40",
@@ -1311,7 +1976,12 @@ export const MEME_MEDIA = {
     "credit": "magnets99",
     "sourceTitle": "Dramatic Look",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "dramatic-chipmunk": {
     "videoId": "mfhBM_Yay6w",
@@ -1321,7 +1991,12 @@ export const MEME_MEDIA = {
     "credit": "libertycityemergency",
     "sourceTitle": "**Original** The Dramatic Chipmunk **Original**",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "monkey-puppet": {
     "videoId": "JN9soggxKj8",
@@ -1331,7 +2006,12 @@ export const MEME_MEDIA = {
     "credit": "Safouan Ad",
     "sourceTitle": "pedro monkey puppet",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "penguin": {
     "videoId": "GqT_9FJ16lw",
@@ -1341,7 +2021,12 @@ export const MEME_MEDIA = {
     "credit": "Know Your Meme",
     "sourceTitle": "Know Your Meme: Socially Awkward Penguin",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "trollface": {
     "videoId": "zIVUfrDbdpI",
@@ -1351,7 +2036,12 @@ export const MEME_MEDIA = {
     "credit": "mindlessgonzo",
     "sourceTitle": "Evil Troll Face Meme (Extended, Improved Start)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "y-u-no": {
     "videoId": "TucWudyVjcg",
@@ -1361,7 +2051,12 @@ export const MEME_MEDIA = {
     "credit": "animeme",
     "sourceTitle": "QUICK MEME - Y U NO",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "forever-alone": {
     "videoId": "gq4MU_hfoGg",
@@ -1371,7 +2066,12 @@ export const MEME_MEDIA = {
     "credit": "bery berousek",
     "sourceTitle": "FOREVER ALONE meme anime...",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "me-gusta": {
     "videoId": "rxdDIwVWrxI",
@@ -1381,7 +2081,12 @@ export const MEME_MEDIA = {
     "credit": "Victorinox126",
     "sourceTitle": "Me Gusta Song",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "rage-guy": {
     "videoId": "LbjLvMISqCw",
@@ -1391,7 +2096,12 @@ export const MEME_MEDIA = {
     "credit": "JT720",
     "sourceTitle": "FUUU (Rage guy meme)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "okay-guy": {
     "videoId": "Sqh-_2LhXBk",
@@ -1401,7 +2111,12 @@ export const MEME_MEDIA = {
     "credit": "PistolShrimps",
     "sourceTitle": "Rage Comics - In Real Life",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "not-bad": {
     "videoId": "rMaHfyeTfRU",
@@ -1411,7 +2126,12 @@ export const MEME_MEDIA = {
     "credit": "DrLockdown",
     "sourceTitle": "Confused/Unimpressed Obama (Meme Template)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "challenge-accepted": {
     "videoId": "HOGhVPfV8zc",
@@ -1421,7 +2141,12 @@ export const MEME_MEDIA = {
     "credit": "DIGVIJAY SINGH VAGHELA",
     "sourceTitle": "CHALLENGE ACCEPTED MEME",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "why-cat": {
     "videoId": "lZFZx1awHIU",
@@ -1431,7 +2156,12 @@ export const MEME_MEDIA = {
     "credit": "Kitty POVs",
     "sourceTitle": "The original videos behind the cat memes | original vs meme ",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "confused-math": {
     "videoId": "hlLzgUn5tPI",
@@ -1441,7 +2171,12 @@ export const MEME_MEDIA = {
     "credit": "Lynses Mesina",
     "sourceTitle": "Confused Math Lady woman Meme (WITH SOUND)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "thinking": {
     "videoId": "8gKbraVbGyQ",
@@ -1451,7 +2186,12 @@ export const MEME_MEDIA = {
     "credit": "The Fonz",
     "sourceTitle": "Roll Safe ORIGINAL Black guy points finger at forehead meme (Funny)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "blink-guy": {
     "videoId": "8uyTWFUNdxc",
@@ -1461,7 +2201,12 @@ export const MEME_MEDIA = {
     "credit": "Szlifier",
     "sourceTitle": "White Guy Blinking - Drew's Meme Reaction",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "salt-bae": {
     "videoId": "D4eC4xf8a7k",
@@ -1471,7 +2216,12 @@ export const MEME_MEDIA = {
     "credit": "Millennials Trends",
     "sourceTitle": "salt bae meme video",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "just-do-it": {
     "videoId": "ZXsQAXx_ao0",
@@ -1481,7 +2231,12 @@ export const MEME_MEDIA = {
     "credit": "MotivaShian",
     "sourceTitle": "Shia LaBeouf \"Just Do It\" Motivational Speech (Original Video by LaBeouf, Rönkkö & Turner)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "john-cena": {
     "videoId": "da4nH9Er3Ss",
@@ -1491,7 +2246,12 @@ export const MEME_MEDIA = {
     "credit": "Tim Jennings",
     "sourceTitle": "Unexpected John Cena Memes Compilation",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "dab": {
     "videoId": "GRpJk1uERKA",
@@ -1501,7 +2261,12 @@ export const MEME_MEDIA = {
     "credit": "Behind The Meme",
     "sourceTitle": "What is the dab? The history and meaning of the popular dance and memes",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "floss": {
     "videoId": "KtKaDQ_p3i4",
@@ -1511,7 +2276,12 @@ export const MEME_MEDIA = {
     "credit": "lagrafx",
     "sourceTitle": "Katy Perry  'Dancing Backpack Kid' SNL",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "take-money": {
     "videoId": "OnB1TgxgwEA",
@@ -1521,7 +2291,12 @@ export const MEME_MEDIA = {
     "credit": "ps3sweden1102",
     "sourceTitle": "Shut up and take my money",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "fry-squint": {
     "videoId": "OGAu_DeKckI",
@@ -1531,7 +2306,12 @@ export const MEME_MEDIA = {
     "credit": "Crimson Scarlet",
     "sourceTitle": "Futurama (Fry) - Not Sure If... [Original]",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "aliens": {
     "videoId": "9IIUeVKAYN0",
@@ -1541,7 +2321,12 @@ export const MEME_MEDIA = {
     "credit": "Jeremy Alien Smith",
     "sourceTitle": "Legendary Giorgio Meme found in \"The Visitors\"",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "one-does-not": {
     "videoId": "r21CMDyPuGo",
@@ -1551,7 +2336,12 @@ export const MEME_MEDIA = {
     "credit": "downtownbingosaga",
     "sourceTitle": "One Does Not Simply Walk into Mordor - The Origin Of Memes",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "winter-coming": {
     "videoId": "8sS7-CfPn6Q",
@@ -1561,7 +2351,12 @@ export const MEME_MEDIA = {
     "credit": "Hybernaados",
     "sourceTitle": "Pekka Pouta - Winter is coming (Original)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "image"
   },
   "fine-dining": {
     "videoId": "OdCq_FtjoxE",
@@ -1571,7 +2366,12 @@ export const MEME_MEDIA = {
     "credit": "Bunt",
     "sourceTitle": "Dump Everything That Isn't About Fine Dining",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "khong-he-tran": {
     "videoId": "QBCd2Ptojro",
@@ -1581,7 +2381,12 @@ export const MEME_MEDIA = {
     "credit": "™_ Mầm cà rốt _€",
     "sourceTitle": "Ôi Thật Giả Trân :)))))))",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "het-cuu": {
     "videoId": "2BGF6DcKq-g",
@@ -1591,7 +2396,12 @@ export const MEME_MEDIA = {
     "credit": "Catnap",
     "sourceTitle": "meme hết cứu :)",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "ao-that": {
     "videoId": "TBXbSxbBbvU",
@@ -1601,7 +2411,12 @@ export const MEME_MEDIA = {
     "credit": "Sweety",
     "sourceTitle": "Ảo thật đấy bản gốc :)) meme",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "o-may-zing": {
     "videoId": "wdawpFMpNKE",
@@ -1611,7 +2426,12 @@ export const MEME_MEDIA = {
     "credit": "Donalro",
     "sourceTitle": "Amazing Good Job Em | Tổng Hợp Câu Ơ Mây Zing Gút Chóp Em Của Binz",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "xin-vinh-biet": {
     "videoId": "WlldyTADho0",
@@ -1621,7 +2441,12 @@ export const MEME_MEDIA = {
     "credit": "hảo hán official",
     "sourceTitle": "nguồn gốc của meme xin vĩnh biệt cụ",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "di-vao-long-dat": {
     "videoId": "4pfceT0Tt3c",
@@ -1631,7 +2456,12 @@ export const MEME_MEDIA = {
     "credit": "MEME VN",
     "sourceTitle": "HÀI - Những Pha Test Cô Vít Đi Vào Lòng Đất - MEME VN",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "uy-tin": {
     "videoId": "lzdP0j-I9Fk",
@@ -1641,7 +2471,12 @@ export const MEME_MEDIA = {
     "credit": "TVVM Official",
     "sourceTitle": "Uy tín luôn - cre: Game là dễ",
     "verified": "2026-12-03",
-    "sourceKind": "Clip minh họa / giải thích"
+    "sourceKind": "Clip minh họa / giải thích",
+    "clip": {
+      "start": 0,
+      "end": 8
+    },
+    "presentation": "video"
   },
   "loading_99": {
     "localVideo": "./assets/memes/loading.webm",
@@ -1651,6 +2486,11 @@ export const MEME_MEDIA = {
     "sourceTitle": "Vòng lặp 99% do Memevault tạo",
     "verified": "2026-12-03",
     "sourceKind": "Hoạt hình gốc của Memevault",
-    "explanation": "Thẻ đùa do Memevault tạo: thanh tải luôn đứng ở 99%. Video minh họa cảm giác chờ mãi mà không hoàn thành, không gán một nguồn meme có sẵn."
+    "explanation": "Thẻ đùa do Memevault tạo: thanh tải luôn đứng ở 99%. Video minh họa cảm giác chờ mãi mà không hoàn thành, không gán một nguồn meme có sẵn.",
+    "clip": {
+      "start": 0,
+      "end": 4
+    },
+    "presentation": "video"
   }
 };

@@ -8,6 +8,7 @@ assert.equal(new Set(MEMES.map(m=>m.num)).size,MEMES.length);
 for(const m of MEMES){
  const media=MEME_MEDIA[m.id];
  assert.ok(media?.explanation && media.poster && media.credit && media.sourceUrl,`Missing media/context: ${m.id}`);
+ assert.ok(media.clip?.start>=0 && media.clip.end>media.clip.start && media.clip.end-media.clip.start<=15,`Unbounded clip: ${m.id}`);
  assert.ok(media.localVideo || /^[a-zA-Z0-9_-]{11}$/.test(media.videoId),`Invalid player: ${m.id}`);
 }
 const mythics=MEMES.filter(m=>m.rarity==='mythic');
