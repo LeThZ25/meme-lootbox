@@ -6,13 +6,6 @@ Web tĩnh HTML/CSS/ES Modules, không cần build hoặc backend. 128 meme, 5 đ
 
 Chạy `python -m http.server 4173`, mở http://localhost:4173. Không mở trực tiếp index.html bằng file:// vì ES Modules cần HTTP.
 
-## Đưa lên Netlify
-
-- Giải nén `meme-lootbox-netlify.zip`, kéo thư mục chứa trực tiếp `index.html` vào https://app.netlify.com/drop.
-- Nếu kết nối Git: để trống Build command; Publish directory là `.`. File `netlify.toml` đã khai báo thư mục publish và security headers.
-- Không cần biến môi trường, khóa API hay cài thư viện.
-- ZIP chỉ gồm website, cấu hình Netlify và hướng dẫn; không chứa công cụ kiểm tra.
-
 ## Nội dung và âm thanh
 
 Bổ sung 24 meme Thần Thoại mới, nâng nhóm này từ 3 lên 27 meme (Shrek, Epic Sax Guy, Crab Rave, Numa Numa, Shooting Stars, v.v.). VFX/SFX, tỷ lệ rơi và bảo hiểm giữ nguyên. Tiến độ đã lưu tiếp tục sử dụng được.
