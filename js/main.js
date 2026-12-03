@@ -1,3 +1,5 @@
+import { MEME_MEDIA } from './meme-media.js';
+import { MediaViewer } from './media-viewer.js';
 import { resolveRoll, EARLY_MYTHIC_RATE, EARLY_LEGENDARY_RATE } from './roll-engine.js';
 import { playMythic } from './mythic-effects.js';
 import { MEMES, RARITY_CONFIG } from "./memes-data.js";
@@ -67,6 +69,7 @@ const writeStorage = (key, value) => { try { localStorage.setItem(key, JSON.stri
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 let motionOff = motionPreference.matches;
 document.documentElement.dataset.motion = motionOff ? 'off' : 'on';
+const mediaViewer = new MediaViewer(audio);
 // State
 let taps = 0;
 let unlockedIds = new Set((Array.isArray(readStorage(STORAGE_KEY, [])) ? readStorage(STORAGE_KEY, []) : []).filter(id => MEMES.some(m => m.id === id)));
@@ -164,6 +167,7 @@ async function handleChestHit() {
 
 function revealMeme(meme, withExplosion = true) {
   const rInfo = RARITY_CONFIG[meme.rarity];
+  mediaViewer.show(meme);
 
   if (withExplosion && !motionOff) {
     flashOverlay.style.opacity = "0.12";
@@ -188,7 +192,8 @@ function revealMeme(meme, withExplosion = true) {
   cardCode.textContent = `#${String(meme.num).padStart(2, "0")}/${MEMES.length}`;
   memeTitle.textContent = `${meme.emoji} ${meme.title}`;
   memeDesc.textContent = meme.desc;
-  clipLink.href = meme.url;
+  clipLink.href = MEME_MEDIA[meme.id]?.sourceUrl || meme.url;
+  clipLink.textContent = MEME_MEDIA[meme.id] ? "↗ Xem trên YouTube" : "🎬 Tìm / xem clip";
 
   chestStageView.classList.remove("active");
   revealStageView.classList.add("active");
@@ -203,6 +208,7 @@ function revealMeme(meme, withExplosion = true) {
 
 function resetToChest() {
   stageRenderer.stop();
+  mediaViewer.stop();
   taps = 0;
   document.getElementById("sealMeter").setAttribute("aria-valuenow", "0");
   sealFill.style.width = "0%";
@@ -247,7 +253,7 @@ function renderDex() {
 
 // 3D Holographic Card Tilt
 holoWrapper.addEventListener("pointermove", (e) => {
-  if (motionOff || e.pointerType === "touch") return;
+  if (motionOff || e.pointerType === "touch" || !mediaViewer.box.hidden) return;
   const rect = memeCard.getBoundingClientRect();
   const x = (e.clientX - rect.left) / rect.width;
   const y = (e.clientY - rect.top) / rect.height;
@@ -270,6 +276,7 @@ nextSpinBtn.addEventListener("click", resetToChest);
 
 soundToggle.addEventListener("click", () => {
   const isMuted = audio.toggleMute();
+  mediaViewer.stop();
   soundToggle.textContent = isMuted ? "🔇" : "🔊";
   soundToggle.setAttribute("aria-pressed", String(isMuted));
   writeStorage("meme_muted", isMuted);
@@ -312,6 +319,12 @@ function renderLibrary() {
     card.style.setProperty('--poster-hue', (meme.num * 47) % 360);
     card.setAttribute('aria-label', `${meme.title}. ${owned ? 'Đã mở khóa, xem lại' : 'Chưa mở khóa, xem trước'}`);
     const art = document.createElement('span'); art.className = 'archive-art'; art.textContent = meme.emoji;
+    const media=MEME_MEDIA[meme.id];
+    if(media){
+      const image=document.createElement('img');image.src=media.poster;image.alt='';image.loading='lazy';image.decoding='async';image.width=480;image.height=360;
+      image.addEventListener('error',()=>{image.remove();art.classList.remove('has-poster');art.textContent=meme.emoji;},{once:true});
+      art.textContent='';art.append(image);art.classList.add('has-poster');
+    }
     const code = document.createElement('span'); code.className = 'archive-code'; code.textContent = '#' + String(meme.num).padStart(3, '0') + (owned ? ' · ĐÃ MỞ' : ' · XEM TRƯỚC');
     const name = document.createElement('strong'); name.textContent = meme.title;
     const rarity = document.createElement('small'); rarity.textContent = RARITY_CONFIG[meme.rarity].label;
@@ -332,6 +345,7 @@ function renderLibrary() {
 for (const control of [searchInput, rarityFilter, ownedFilter]) control.addEventListener('input', renderLibrary);
 const motionToggle = document.getElementById('motionToggle');
 function updateMotion() {
+  mediaViewer.stop();
   document.documentElement.dataset.motion = motionOff ? 'off' : 'on';
   motionToggle.textContent = motionOff ? 'Bật hiệu ứng' : 'Tạm dừng hiệu ứng';
   memeCard.style.transform = '';
@@ -349,7 +363,7 @@ audio.volume = Math.max(0, Math.min(1, Number(readStorage('meme_volume', .35)) |
 soundToggle.textContent = audio.muted ? '🔇' : '🔊';
 soundToggle.setAttribute('aria-pressed', String(audio.muted));
 const volume = document.getElementById('volumeControl'); volume.value = audio.volume * 100;
-volume.addEventListener('input', () => { audio.volume = Number(volume.value) / 100; audio.master?.gain.setValueAtTime(audio.muted ? 0 : audio.volume, audio.ctx.currentTime); writeStorage('meme_volume', audio.volume); });
+volume.addEventListener('input', () => { mediaViewer.stop(); audio.volume = Number(volume.value) / 100; audio.master?.gain.setValueAtTime(audio.muted ? 0 : audio.volume, audio.ctx.currentTime); writeStorage('meme_volume', audio.volume); });
 updateMotion();
 // Init UI
 pityCountEl.textContent = String(pityCounter);

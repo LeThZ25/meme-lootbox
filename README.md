@@ -43,3 +43,10 @@ Build command: `node scripts/build.mjs`. Output directory: `dist`. Không cần 
 Nhánh Thần Thoại thường xuất hiện với tỷ lệ 0,5%, sau đó có 50% lệch Huyền Thoại. Tỷ lệ cuối cùng: 0,25% / 4,75% / 15% / 35% / 45%. Bảo hiểm lượt 10 và link cố định là ngoại lệ. Tín hiệu sớm (1% Thần Thoại, 4% Huyền Thoại) chỉ là hiệu ứng dự báo, không thay đổi kết quả. Kết quả chỉ được lưu sau chuỗi hé lộ.
 
 SFX là chuỗi âm tổng hợp riêng, không phải bản ghi âm gốc. Thần Thoại mới phải có motif và score riêng; `node scripts/validate.mjs` kiểm tra điều này trước build. VFX dùng Modern Web Guidance và tôn trọng chế độ giảm chuyển động.
+
+
+## Media Thần Thoại
+
+27 meme Thần Thoại sử dụng ảnh preview video YouTube, giải thích tiếng Việt và player nhúng chỉ được tạo khi bấm xem. Metadata (tên video và kênh) được kiểm tra bằng YouTube oEmbed ngày 2026-12-03, lưu tại `js/meme-media.js`. Clip là video minh họa/bản đăng nguồn, không khẳng định mọi clip đều là bản đăng đầu tiên; Ricardo dùng video giải thích, Shrek dùng trailer.
+
+Không tải lại hoặc đóng gói bản sao video/âm thanh. Preview và player phụ thuộc YouTube, có thể bị chặn nhúng hoặc giới hạn khu vực; luôn có liên kết mở tại nguồn và Canvas dự phòng khi ảnh lỗi. Âm thanh clip điều chỉnh trong player; tắt tiếng/đổi âm lượng/tạm dừng hiệu ứng của app sẽ đóng clip. SFX mở rương vẫn là âm tổng hợp riêng. Các nhóm ngoài Thần Thoại hiện tiếp tục dùng Canvas/emoji.

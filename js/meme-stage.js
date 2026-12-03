@@ -1,3 +1,4 @@
+import { MEME_MEDIA } from './meme-media.js';
 import { drawMythic } from './mythic-effects.js';
 /**
  * 60fps Animated Meme Stage Engine
@@ -39,6 +40,20 @@ export class MemeStageRenderer {
     this.imgEl.hidden = true;
     this.vidEl.hidden = true;
 
+    const media=MEME_MEDIA[meme.id];
+    if(media && !meme.customGif){
+      this.drawFrame(meme,0);
+      this.imgEl.onload=()=>{
+        this.stop();this.imgEl.hidden=false;this.canvas.hidden=true;
+        document.getElementById('mediaStatus').textContent='Ảnh preview · '+media.credit+' · Bấm xem để nghe âm thanh của clip.';
+      };
+      this.imgEl.onerror=()=>{
+        document.getElementById('mediaStatus').textContent='Không tải được ảnh preview. Bạn vẫn có thể xem clip hoặc đọc giải thích bên dưới.';
+        this.imgEl.hidden=true;this.canvas.hidden=false;this.startLoop();
+      };
+      this.imgEl.src=media.poster;
+      return;
+    }
     // Nếu người dùng cấu hình customGif thật trong assets/memes/
     if (meme.customGif && meme.customGif.trim() !== "") {
       const src = meme.customGif.trim();
@@ -80,7 +95,7 @@ export class MemeStageRenderer {
       return;
     }
     if (!this.imgEl.hidden) {
-      if (document.documentElement.dataset.motion !== 'off') return;
+      if (MEME_MEDIA[this.currentMeme.id] || document.documentElement.dataset.motion !== 'off') return;
       this.imgEl.hidden = true;
       this.canvas.hidden = false;
     }

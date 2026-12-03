@@ -1,3 +1,4 @@
+import { MEME_MEDIA } from '../js/meme-media.js';
 import assert from 'node:assert/strict';
 import { MEMES,RARITY_CONFIG } from '../js/memes-data.js';
 import { MYTHIC_PROFILES } from '../js/mythic-profiles.js';
@@ -5,7 +6,7 @@ import { resolveRoll } from '../js/roll-engine.js';
 assert.equal(new Set(MEMES.map(m=>m.id)).size,MEMES.length);
 assert.equal(new Set(MEMES.map(m=>m.num)).size,MEMES.length);
 const mythics=MEMES.filter(m=>m.rarity==='mythic');
-for(const m of mythics){const p=MYTHIC_PROFILES[m.id];assert.ok(p?.motif&&p?.notes.length>=4,`Missing Mythic profile: ${m.id}`);}
+for(const m of mythics){assert.ok(MEME_MEDIA[m.id]?.explanation && /^[a-zA-Z0-9_-]{11}$/.test(MEME_MEDIA[m.id].videoId),`Missing verified media: ${m.id}`);const p=MYTHIC_PROFILES[m.id];assert.ok(p?.motif&&p?.notes.length>=4,`Missing Mythic profile: ${m.id}`);}
 assert.equal(new Set(mythics.map(m=>MYTHIC_PROFILES[m.id].motif)).size,mythics.length);
 assert.equal(new Set(mythics.map(m=>JSON.stringify(MYTHIC_PROFILES[m.id].notes))).size,mythics.length);
 const base={memes:MEMES,config:RARITY_CONFIG,owned:new Set(),pity:0};

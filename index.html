@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="./css/animations.css" />
   <link rel="stylesheet" href="./css/upgrade.css" />
   <link rel="stylesheet" href="./css/mythic.css" />
+  <link rel="stylesheet" href="./css/media.css" />
 </head>
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
@@ -133,12 +134,16 @@
 
             <div class="media-viewport" id="mediaViewport">
               <canvas id="memeCanvas" width="480" height="270"></canvas>
-              <img id="customMediaImg" alt="Meme GIF" hidden />
+              <img id="customMediaImg" alt="Ảnh preview meme" width="480" height="360" decoding="async" hidden />
+              <div class="source-player" id="sourcePlayer" hidden></div>
               <video id="customMediaVid" loop muted playsinline hidden></video>
             </div>
 
             <h2 class="meme-title" id="memeTitle" tabindex="-1">Tên Meme</h2>
             <p class="meme-desc" id="memeDesc">Mô tả meme hài hước</p>
+            <div class="media-actions"><button class="btn-secondary" type="button" id="playSourceBtn" hidden>▶ Xem clip & âm thanh</button><button class="btn-secondary" type="button" id="closeSourceBtn" hidden>Đóng clip</button></div>
+            <p class="media-status" id="mediaStatus" role="status"></p>
+            <section class="meme-context" id="memeContext" hidden><h3>Meme này là gì?</h3><p id="memeExplanation"></p><a id="memeSource" target="_blank" rel="noopener noreferrer">Nguồn video · YouTube ↗</a></section>
           </article>
         </div>
 
