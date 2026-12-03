@@ -1,0 +1,14 @@
+.card-panel[data-charge="mythic"]{box-shadow:0 0 100px #ec489999,inset 0 0 50px #ffd75c44}
+.card-panel[data-charge="legendary"]{box-shadow:0 0 80px #f59e0b88}
+.card-panel[data-charge="fail"]{filter:saturate(.25);border-color:#f97316}
+.mythic-explosion{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:65;font-size:clamp(22px,6vw,70px);font-weight:900;color:#ffe88b;text-shadow:0 0 35px #ff4cc0;background:radial-gradient(ellipse,#883c8944,transparent 65%);opacity:0}
+@media(prefers-reduced-motion:no-preference){
+  html[data-motion="on"] .mythic-explosion{animation:mythicNova 1.8s ease-out both}
+  html[data-motion="on"] .card-panel[data-charge="mythic"] .chest-svg{animation:mythicCharge .9s ease-in both}
+  html[data-motion="on"] .card-panel[data-charge="fail"] .chest-svg{animation:mythicFail .65s ease-out both}
+  html[data-motion="on"] .meme-card[data-mythic="true"]{animation:mythicArrival 1s ease-out}
+}
+@keyframes mythicNova{0%{opacity:0;transform:scale(.55)}25%{opacity:1}65%{opacity:1}100%{opacity:0;transform:scale(1.4)}}
+@keyframes mythicCharge{to{transform:translateY(-25px) scale(1.22) rotate(-7deg)}}
+@keyframes mythicFail{35%{transform:rotate(14deg)}70%{transform:translateY(22px) rotate(-12deg)}100%{transform:scale(.8)}}
+@keyframes mythicArrival{from{opacity:0;transform:perspective(900px) rotateY(-65deg) scale(.6)}to{opacity:1;transform:none}}

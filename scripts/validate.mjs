@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import { MEMES,RARITY_CONFIG } from '../js/memes-data.js';
+import { MYTHIC_PROFILES } from '../js/mythic-profiles.js';
+import { resolveRoll } from '../js/roll-engine.js';
+assert.equal(new Set(MEMES.map(m=>m.id)).size,MEMES.length);
+assert.equal(new Set(MEMES.map(m=>m.num)).size,MEMES.length);
+const mythics=MEMES.filter(m=>m.rarity==='mythic');
+for(const m of mythics){const p=MYTHIC_PROFILES[m.id];assert.ok(p?.motif&&p?.notes.length>=4,`Missing Mythic profile: ${m.id}`);}
+assert.equal(new Set(mythics.map(m=>MYTHIC_PROFILES[m.id].motif)).size,mythics.length);
+assert.equal(new Set(mythics.map(m=>JSON.stringify(MYTHIC_PROFILES[m.id].notes))).size,mythics.length);
+const base={memes:MEMES,config:RARITY_CONFIG,owned:new Set(),pity:0};
+const sequence=(...values)=>()=>{assert.ok(values.length);return values.shift();};
+let r=resolveRoll({...base,random:sequence(0,0,0)});assert.equal(r.miss,true);assert.equal(r.meme.rarity,'legendary');
+r=resolveRoll({...base,random:sequence(0,.9,0)});assert.equal(r.miss,false);assert.equal(r.meme.rarity,'mythic');
+r=resolveRoll({...base,pity:9,forcedId:'doge',random:()=>0});assert.equal(r.meme.rarity,'mythic');assert.equal(r.pity,true);
+r=resolveRoll({...base,forcedId:'rick',random:()=>0});assert.equal(r.meme.id,'rick');assert.equal(r.miss,false);
+console.log(`PASS: ${MEMES.length} unique memes; ${mythics.length} distinct Mythic motifs/scores; downgrade, win, forced link and protected pity.`);

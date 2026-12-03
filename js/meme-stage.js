@@ -1,3 +1,4 @@
+import { drawMythic } from './mythic-effects.js';
 /**
  * 60fps Animated Meme Stage Engine
  * Vẽ hiệu ứng động trực tiếp lên HTML5 Canvas cho từng meme, đảm bảo không bao giờ
@@ -98,6 +99,7 @@ export class MemeStageRenderer {
     const H = this.canvas.height;
     ctx.clearRect(0, 0, W, H);
 
+    if (meme.rarity === 'mythic') { drawMythic(ctx,W,H,t,meme); return; }
     switch (meme.scene) {
       case "rick":
         this.sceneRick(ctx, W, H, t);

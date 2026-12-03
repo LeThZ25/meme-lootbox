@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#100e19" />
-  <meta name="description" content="Mở rương miễn phí, khám phá 128 meme và xây bộ sưu tập của riêng bạn." />
+  <meta name="description" content="Mở rương miễn phí, khám phá 168 meme và xây bộ sưu tập của riêng bạn." />
   <title>MYSTERY DROP 2026 — Mở Rương Nhân Phẩm</title>
 
   <!-- Open Graph Preview cho Messenger, Zalo, Discord -->
@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="./css/layout.css" />
   <link rel="stylesheet" href="./css/animations.css" />
   <link rel="stylesheet" href="./css/upgrade.css" />
+  <link rel="stylesheet" href="./css/mythic.css" />
 </head>
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
@@ -28,7 +29,7 @@
     <nav class="site-nav" aria-label="Điều hướng chính"><a class="brand" href="./">✳ <span>meme<span class="brand-light">vault</span><small>INTERNET CULTURE CLUB</small></span></a><a class="nav-link" href="#library">Khám phá bộ sưu tập ↗</a></nav>
     <div class="page-heading"><span class="eyebrow">MỘT CHÚT MAY MẮN. RẤT NHIỀU TIẾNG CƯỜI.</span><h1>Mở rương.<br/>Nhận <em>vũ trụ meme.</em></h1><p>Nhân phẩm có thể hên xui. Niềm vui thì luôn có.</p></div>
     <div class="play-layout">
-    <aside class="intro-panel"><span class="eyebrow">THE ORIGINAL MEME DROP</span><h2>Nhỏ một cú chạm.<br/>Lớn một cú <span>plot twist.</span></h2><p>Từ huyền thoại Rickroll đến chiếc mèo đang xoay trong đầu bạn. Bộ sưu tập internet đang chờ được mở khóa.</p><div class="sticker-cloud" aria-hidden="true"><span>🐸</span><span>🗿</span><span>🐱</span><b>much luck.<br/>very wow.</b></div><div class="intro-stats"><div><strong>128</strong><span>meme để khám phá</span></div><div><strong>05</strong><span>cấp độ hiếm</span></div><div><strong>0đ</strong><span>100% miễn phí</span></div></div><p class="tiny-note">✦ Không đăng nhập · Tiến độ lưu trên thiết bị</p></aside>
+    <aside class="intro-panel"><span class="eyebrow">THE ORIGINAL MEME DROP</span><h2>Nhỏ một cú chạm.<br/>Lớn một cú <span>plot twist.</span></h2><p>Từ huyền thoại Rickroll đến chiếc mèo đang xoay trong đầu bạn. Bộ sưu tập internet đang chờ được mở khóa.</p><div class="sticker-cloud" aria-hidden="true"><span>🐸</span><span>🗿</span><span>🐱</span><b>much luck.<br/>very wow.</b></div><div class="intro-stats"><div><strong>168</strong><span>meme để khám phá</span></div><div><strong>05</strong><span>cấp độ hiếm</span></div><div><strong>0đ</strong><span>100% miễn phí</span></div></div><p class="tiny-note">✦ Không đăng nhập · Tiến độ lưu trên thiết bị</p></aside>
     <section class="card-panel" id="appPanel">
       <!-- Top Navigation / Status -->
       <header class="top-bar">
@@ -127,7 +128,7 @@
 
             <div class="card-meta-top">
               <span class="rarity-badge" id="rarityBadge">THẦN THOẠI</span>
-              <span class="card-code" id="cardCode">#01/128</span>
+              <span class="card-code" id="cardCode">#01/168</span>
             </div>
 
             <div class="media-viewport" id="mediaViewport">
@@ -151,10 +152,10 @@
         </div>
       </div>
 
-      <!-- BỘ SƯU TẬP 128 MEME (LƯU LOCALSTORAGE) -->
+      <!-- BỘ SƯU TẬP 168 MEME (LƯU LOCALSTORAGE) -->
       <footer class="dex-section" id="dexSection">
         <div class="dex-header">
-          <span>🎒 Bộ Sưu Tập Đã Mở (<strong id="dexCount">0</strong>/128)</span>
+          <span>🎒 Bộ Sưu Tập Đã Mở (<strong id="dexCount">0</strong>/168)</span>
           <button class="text-btn" id="resetDexBtn" type="button">Làm mới</button>
         </div>
         <div class="dex-strip" id="dexStrip">
@@ -164,7 +165,7 @@
     <div class="preferences"><button type="button" class="pill-btn" id="motionToggle">Tạm dừng hiệu ứng</button><label for="volumeControl">Âm lượng <input id="volumeControl" type="range" min="0" max="100" value="35" /></label></div>
     <p class="tiny-note">Phá 5 lớp phong ấn · Mỗi 10 lượt chắc chắn có Thần thoại</p>
     </section></div>
-    <section class="library" id="library"><div class="library-heading"><div><span class="eyebrow">SƯU TẬP CẢ INTERNET</span><h2>Chiếc bảo tàng meme của bạn<span>.</span></h2></div><span id="libraryCount">128 meme</span></div><div class="library-tools"><label>Tìm meme<input type="search" id="memeSearch" placeholder="Thử: mèo, Doge, Rickroll…" /></label><label>Độ hiếm<select id="rarityFilter"><option value="all">Tất cả độ hiếm</option><option value="mythic">Thần thoại</option><option value="legendary">Huyền thoại</option><option value="epic">Sử thi</option><option value="rare">Hiếm</option><option value="common">Thường</option></select></label><label>Trạng thái<select id="ownedFilter"><option value="all">Tất cả meme</option><option value="owned">Đã mở khóa</option><option value="locked">Chưa mở khóa</option></select></label></div><progress id="collectionProgress" value="0" max="128" aria-label="Tiến độ bộ sưu tập"></progress><div class="library-grid" id="libraryGrid"></div><p id="libraryEmpty" hidden>Không tìm thấy meme. Thử từ khóa hoặc bộ lọc khác nhé.</p></section>
+    <section class="library" id="library"><div class="library-heading"><div><span class="eyebrow">SƯU TẬP CẢ INTERNET</span><h2>Chiếc bảo tàng meme của bạn<span>.</span></h2></div><span id="libraryCount">168 meme</span></div><div class="library-tools"><label>Tìm meme<input type="search" id="memeSearch" placeholder="Thử: mèo, Doge, Rickroll…" /></label><label>Độ hiếm<select id="rarityFilter"><option value="all">Tất cả độ hiếm</option><option value="mythic">Thần thoại</option><option value="legendary">Huyền thoại</option><option value="epic">Sử thi</option><option value="rare">Hiếm</option><option value="common">Thường</option></select></label><label>Trạng thái<select id="ownedFilter"><option value="all">Tất cả meme</option><option value="owned">Đã mở khóa</option><option value="locked">Chưa mở khóa</option></select></label></div><progress id="collectionProgress" value="0" max="168" aria-label="Tiến độ bộ sưu tập"></progress><div class="library-grid" id="libraryGrid"></div><p id="libraryEmpty" hidden>Không tìm thấy meme. Thử từ khóa hoặc bộ lọc khác nhé.</p></section>
     <footer class="site-footer"><span>✳ memevault / made for the plot.</span><span>Không phần thưởng tiền mặt. Chỉ có meme & niềm vui.</span></footer>
     <p class="status-toast" id="statusMessage" role="status"></p>
   </main>
@@ -173,18 +174,18 @@
   <dialog class="modal-backdrop" id="ratesModal" closedby="any" aria-labelledby="modalTitle">
     <div class="modal-card">
       <div class="modal-head">
-        <h1 id="modalTitle">📊 Bảng Tỷ Lệ Rơi (128 Meme)</h1>
+        <h1 id="modalTitle">📊 Bảng Tỷ Lệ Rơi (168 Meme)</h1>
         <button class="icon-btn" id="closeRatesBtn" autofocus type="button" aria-label="Đóng">✕</button>
       </div>
       <div class="rate-list">
-        <div class="rate-item"><span class="dot mythic">★★★ THẦN THOẠI</span><span>0.5% (Bảo hiểm 10)</span></div>
-        <div class="rate-item"><span class="dot legendary">★★ HUYỀN THOẠI</span><span>4.5%</span></div>
+        <div class="rate-item"><span class="dot mythic">★★★ THẦN THOẠI</span><span>0.25% cuối cùng (Bảo hiểm 10)</span></div>
+        <div class="rate-item"><span class="dot legendary">★★ HUYỀN THOẠI</span><span>4.75%</span></div>
         <div class="rate-item"><span class="dot epic">★ SỬ THI</span><span>15.0%</span></div>
         <div class="rate-item"><span class="dot rare">◆ HIẾM</span><span>35.0%</span></div>
         <div class="rate-item"><span class="dot common">● THƯỜNG</span><span>45.0%</span></div>
       </div>
       <p class="modal-note">
-        Tỷ lệ trên áp dụng cho độ hiếm ở lượt thường. Lượt bảo hiểm và link ?first có thể thay đổi kết quả. Trong mỗi độ hiếm, ưu tiên meme chưa có.
+        Tín hiệu sớm: 1% Thần Thoại, 4% Huyền Thoại (chỉ dự báo). Nhánh Thần Thoại thường: 0,5%, có 50% lệch Huyền Thoại. Kết quả cuối: 0,25% Thần Thoại, 4,75% Huyền Thoại. Bảo hiểm lượt 10 không lệch. Tỷ lệ trên áp dụng cho độ hiếm ở lượt thường. Lượt bảo hiểm và link ?first có thể thay đổi kết quả. Trong mỗi độ hiếm, ưu tiên meme chưa có.
         Mẹo: Bấm vào bất kỳ thẻ nào trong <strong>Bộ Sưu Tập</strong> bên dưới để xem lại animation & nghe lại nhạc hiệu ứng!
       </p>
     </div>

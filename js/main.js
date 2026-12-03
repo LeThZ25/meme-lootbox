@@ -1,3 +1,5 @@
+import { resolveRoll, EARLY_MYTHIC_RATE, EARLY_LEGENDARY_RATE } from './roll-engine.js';
+import { playMythic } from './mythic-effects.js';
 import { MEMES, RARITY_CONFIG } from "./memes-data.js";
 import { audio } from "./audio-engine.js";
 import { ConfettiSystem } from "./fx-confetti.js";
@@ -70,6 +72,8 @@ let taps = 0;
 let unlockedIds = new Set((Array.isArray(readStorage(STORAGE_KEY, [])) ? readStorage(STORAGE_KEY, []) : []).filter(id => MEMES.some(m => m.id === id)));
 let pityCounter = Math.max(0, Math.min(9, Number(readStorage(PITY_KEY, 0)) || 0));
 let sessionOpenedCount = 0;
+let rolling = false;
+let earlySignal = null;
 
 // URL Rigging (?first=rick)
 const urlParams = new URLSearchParams(window.location.search);
@@ -81,29 +85,6 @@ function saveState() {
   pityCountEl.textContent = String(pityCounter);
 }
 
-function pickMeme() {
-  // 1. Nếu URL có ?first=<id> cho lượt đầu tiên trong phiên
-  if (sessionOpenedCount === 0 && riggedFirstId) {
-    const forced = MEMES.find((m) => m.id === riggedFirstId);
-    if (forced) return forced;
-  }
-
-  // 2. Bảo hiểm Thần Thoại ở lần thứ 10
-  if (pityCounter >= 9) {
-    const mythics = MEMES.filter((m) => m.rarity === "mythic");
-    return mythics[Math.floor(Math.random() * mythics.length)];
-  }
-
-  // Choose rarity first so published category rates remain accurate.
-  const tiers = Object.entries(RARITY_CONFIG);
-  let roll = Math.random() * tiers.reduce((sum, [, r]) => sum + r.weight, 0);
-  let rarity = 'common';
-  for (const [key, config] of tiers) { roll -= config.weight; if (roll < 0) { rarity = key; break; } }
-  const pool = MEMES.filter(m => m.rarity === rarity);
-  const fresh = pool.filter(m => !unlockedIds.has(m.id));
-  const candidates = fresh.length ? fresh : pool;
-  return candidates[Math.floor(Math.random() * candidates.length)];
-}
 
 function spawnHitText(label, color) {
   const el = document.createElement("span");
@@ -116,9 +97,14 @@ function spawnHitText(label, color) {
   setTimeout(() => el.remove(), 760);
 }
 
-function handleChestHit() {
+async function handleChestHit() {
+  if (rolling) return;
   if (!chestStageView.classList.contains("active")) return;
 
+  if(taps===0){
+    const roll=Math.random();
+    earlySignal = pityCounter>=9 ? 'mythic' : roll<EARLY_MYTHIC_RATE ? 'mythic' : roll<EARLY_MYTHIC_RATE+EARLY_LEGENDARY_RATE ? 'legendary' : null;
+  }
   taps++;
   document.getElementById("sealMeter").setAttribute("aria-valuenow", String(taps));
   const stage = SEAL_STAGES[Math.min(taps - 1, SEAL_STAGES.length - 1)];
@@ -142,7 +128,27 @@ function handleChestHit() {
     hintText.textContent = `⚡ Chỉ còn ${remain} lớp phong ấn nữa!`;
     tapBtn.textContent = `🔨 ĐẬP TIẾP (${taps}/${MAX_TAPS})`;
   } else {
-    const chosen = pickMeme();
+    rolling = true;
+    tapBtn.disabled = true;
+    chestArena.disabled = true;
+    const result = resolveRoll({memes:MEMES,config:RARITY_CONFIG,owned:unlockedIds,pity:pityCounter,forcedId:sessionOpenedCount===0?riggedFirstId:null});
+    const chosen = result.meme;
+    try {
+      if (result.signal==='mythic'||result.signal==='legendary'||earlySignal) {
+        const signal=earlySignal||result.signal;
+        appPanel.dataset.charge=signal;
+        hintText.textContent=signal==='mythic'?'✦ TÍN HIỆU THẦN THOẠI — ĐANG XÁC NHẬN…':'✦ TÍN HIỆU HUYỀN THOẠI — ĐANG XÁC NHẬN…';
+        audio.tone(signal==='mythic'?880:440,'sine',.7,.1);
+        await new Promise(resolve=>setTimeout(resolve,motionOff?0:900));
+      }
+      if(result.miss || (earlySignal==='mythic'&&chosen.rarity!=='mythic') || (earlySignal==='legendary'&&!['legendary','mythic'].includes(chosen.rarity))){
+        appPanel.dataset.charge='fail';
+        hintText.textContent=result.miss?'💔 LỆCH RỒI! HUYỀN THOẠI XUẤT HIỆN.':'💨 TÍN HIỆU TAN BIẾN…';
+        audio.tone(330,'sawtooth',.25,.1);audio.tone(110,'triangle',.5,.12,.2);
+        await new Promise(resolve=>setTimeout(resolve,motionOff?0:800));
+      }
+    } finally { delete appPanel.dataset.charge; rolling=false;tapBtn.disabled=false;chestArena.disabled=false; }
+
     sessionOpenedCount++;
     if (chosen.rarity === "mythic") {
       pityCounter = 0;
@@ -167,7 +173,13 @@ function revealMeme(meme, withExplosion = true) {
     confetti.burst(rInfo.color);
   }
 
-  audio.playMemeSound(meme.sound);
+  if(meme.rarity==='mythic') playMythic(audio,meme.id); else audio.playMemeSound(meme.sound);
+  memeCard.dataset.mythic = String(meme.rarity==='mythic');
+  if(withExplosion && meme.rarity==='mythic' && !motionOff) {
+    const explosion=document.createElement('div');explosion.className='mythic-explosion';explosion.setAttribute('aria-hidden','true');
+    explosion.textContent='✦ THẦN THOẠI ✦';document.body.append(explosion);setTimeout(()=>explosion.remove(),1800);
+    confetti.burst('#ffd75c');
+  }
 
   memeCard.style.borderColor = rInfo.color;
   memeCard.style.boxShadow = `0 0 36px ${rInfo.color}55`;
@@ -228,7 +240,7 @@ function renderDex() {
     chip.style.borderColor = rInfo.color;
     chip.textContent = `${meme.emoji} ${meme.title.split("—")[0].trim()}`;
     chip.title = "Nhấn để xem lại thẻ này";
-    chip.addEventListener("click", () => revealMeme(meme, false));
+    chip.addEventListener("click", () => { if(!rolling) revealMeme(meme, false); });
     dexStrip.appendChild(chip);
   });
 }
@@ -271,6 +283,7 @@ ratesModal.addEventListener("click", (e) => {
 });
 
 resetDexBtn.addEventListener("click", () => {
+  if (rolling) return;
   if (!window.confirm("Xóa bộ sưu tập và tiến độ bảo hiểm trên thiết bị này?")) return;
   unlockedIds.clear();
   pityCounter = 0;
@@ -304,6 +317,7 @@ function renderLibrary() {
     const rarity = document.createElement('small'); rarity.textContent = RARITY_CONFIG[meme.rarity].label;
     card.append(art, code, name, rarity);
     card.addEventListener('click', () => {
+      if(rolling)return;
       revealMeme(meme, false);
       appPanel.scrollIntoView({ behavior: motionOff ? 'instant' : 'smooth', block: 'center' });
       document.getElementById('statusMessage').textContent = owned ? 'Đang xem lại meme đã sưu tập.' : 'Chế độ xem trước — mở rương để thêm meme vào bộ sưu tập.';

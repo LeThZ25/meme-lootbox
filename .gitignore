@@ -1,6 +1,7 @@
 # Local browser checks and generated screenshots
 .ui-check/
 node_modules/
+dist/
 
 # Deployment archives
 *.zip
