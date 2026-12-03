@@ -5,6 +5,11 @@ import { MYTHIC_PROFILES } from '../js/mythic-profiles.js';
 import { resolveRoll } from '../js/roll-engine.js';
 assert.equal(new Set(MEMES.map(m=>m.id)).size,MEMES.length);
 assert.equal(new Set(MEMES.map(m=>m.num)).size,MEMES.length);
+for(const m of MEMES){
+ const media=MEME_MEDIA[m.id];
+ assert.ok(media?.explanation && media.poster && media.credit && media.sourceUrl,`Missing media/context: ${m.id}`);
+ assert.ok(media.localVideo || /^[a-zA-Z0-9_-]{11}$/.test(media.videoId),`Invalid player: ${m.id}`);
+}
 const mythics=MEMES.filter(m=>m.rarity==='mythic');
 for(const m of mythics){assert.ok(MEME_MEDIA[m.id]?.explanation && /^[a-zA-Z0-9_-]{11}$/.test(MEME_MEDIA[m.id].videoId),`Missing verified media: ${m.id}`);const p=MYTHIC_PROFILES[m.id];assert.ok(p?.motif&&p?.notes.length>=4,`Missing Mythic profile: ${m.id}`);}
 assert.equal(new Set(mythics.map(m=>MYTHIC_PROFILES[m.id].motif)).size,mythics.length);

@@ -45,7 +45,7 @@ export class MemeStageRenderer {
       this.drawFrame(meme,0);
       this.imgEl.onload=()=>{
         this.stop();this.imgEl.hidden=false;this.canvas.hidden=true;
-        document.getElementById('mediaStatus').textContent='Ảnh preview · '+media.credit+' · Bấm xem để nghe âm thanh của clip.';
+        if(document.getElementById('sourcePlayer').hidden)document.getElementById('mediaStatus').textContent='Ảnh preview · '+media.credit+' · Bấm xem để nghe âm thanh của clip.';
       };
       this.imgEl.onerror=()=>{
         document.getElementById('mediaStatus').textContent='Không tải được ảnh preview. Bạn vẫn có thể xem clip hoặc đọc giải thích bên dưới.';

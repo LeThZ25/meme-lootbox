@@ -193,7 +193,7 @@ function revealMeme(meme, withExplosion = true) {
   memeTitle.textContent = `${meme.emoji} ${meme.title}`;
   memeDesc.textContent = meme.desc;
   clipLink.href = MEME_MEDIA[meme.id]?.sourceUrl || meme.url;
-  clipLink.textContent = MEME_MEDIA[meme.id] ? "↗ Xem trên YouTube" : "🎬 Tìm / xem clip";
+  clipLink.textContent = MEME_MEDIA[meme.id]?.localVideo ? "↗ Mở video" : MEME_MEDIA[meme.id] ? "↗ Xem trên YouTube" : "🎬 Tìm / xem clip";
 
   chestStageView.classList.remove("active");
   revealStageView.classList.add("active");
@@ -204,6 +204,7 @@ function revealMeme(meme, withExplosion = true) {
 
   stageRenderer.render(meme);
   memeTitle.focus({ preventScroll: true });
+  mediaViewer.autoplay();
 }
 
 function resetToChest() {

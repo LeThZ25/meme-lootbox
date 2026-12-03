@@ -13,3 +13,5 @@
 .archive-art.has-poster{position:relative}
 .archive-art.has-poster::after{content:'▶';position:absolute;right:6px;bottom:6px;background:#100c1dcc;border-radius:50%;font-size:13px;display:grid;place-items:center;width:26px;height:26px;color:white}
 .media-actions button:focus-visible{outline:3px solid #d7fc70;outline-offset:3px}
+
+.preferences .autoplay-setting{width:100%;font-size:12px;min-height:32px}.preferences .autoplay-setting input{width:18px;height:18px;accent-color:#d7fc70}.media-viewport:has(.source-player:not([hidden])){min-height:220px}

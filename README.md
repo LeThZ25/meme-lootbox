@@ -45,8 +45,12 @@ Nhánh Thần Thoại thường xuất hiện với tỷ lệ 0,5%, sau đó có
 SFX là chuỗi âm tổng hợp riêng, không phải bản ghi âm gốc. Thần Thoại mới phải có motif và score riêng; `node scripts/validate.mjs` kiểm tra điều này trước build. VFX dùng Modern Web Guidance và tôn trọng chế độ giảm chuyển động.
 
 
-## Media Thần Thoại
+## Media cho toàn bộ bộ sưu tập
 
-27 meme Thần Thoại sử dụng ảnh preview video YouTube, giải thích tiếng Việt và player nhúng chỉ được tạo khi bấm xem. Metadata (tên video và kênh) được kiểm tra bằng YouTube oEmbed ngày 2026-12-03, lưu tại `js/meme-media.js`. Clip là video minh họa/bản đăng nguồn, không khẳng định mọi clip đều là bản đăng đầu tiên; Ricardo dùng video giải thích, Shrek dùng trailer.
+Toàn bộ 168 meme có preview và giải thích tiếng Việt trong `js/meme-media.js`: 167 clip nguồn/minh họa trên YouTube và một video vòng lặp 99% do Memevault tự tạo. Tên video, kênh và thumbnail của các nguồn bổ sung được kiểm tra ngày 2026-12-03. Clip minh họa hoặc giải thích không nhất thiết là bản đăng đầu tiên; meme ảnh dùng video giới thiệu hoặc biến thể có liên quan.
 
-Không tải lại hoặc đóng gói bản sao video/âm thanh. Preview và player phụ thuộc YouTube, có thể bị chặn nhúng hoặc giới hạn khu vực; luôn có liên kết mở tại nguồn và Canvas dự phòng khi ảnh lỗi. Âm thanh clip điều chỉnh trong player; tắt tiếng/đổi âm lượng/tạm dừng hiệu ứng của app sẽ đóng clip. SFX mở rương vẫn là âm tổng hợp riêng. Các nhóm ngoài Thần Thoại hiện tiếp tục dùng Canvas/emoji.
+Video tự phát khi mở/xem thẻ, chỉ có một player hiện hành; chưa tải player khi người dùng chưa mở thẻ. Có checkbox bật/tắt tự phát, lưu trên trình duyệt. Chế độ giảm chuyển động hoặc nút tạm dừng hiệu ứng sẽ không tự phát video. Khi trình duyệt chặn tự phát có tiếng, YouTube player thử lại tắt tiếng và hiện hướng dẫn; người dùng vẫn có thể bấm Play hoặc bật tiếng trong player. Đổi thẻ, đóng clip, tắt tiếng, chỉnh âm lượng hoặc rời tab đều dừng player hiện tại.
+
+Không đóng gói bản sao video/âm thanh YouTube. Thumbnail và player phụ thuộc nguồn, có thể bị chặn nhúng hoặc giới hạn khu vực. Luôn có liên kết mở nguồn và Canvas dự phòng khi ảnh lỗi. `assets/memes/loading.webm` cùng poster SVG là minh họa gốc của dự án.
+
+Kiểm tra: scripts/validate.mjs bảo đảm mọi thẻ có media và context. `.ui-check/check.cjs` kiểm tra luồng chơi; `.ui-check/autoplay.cjs` kiểm tra autoplay, âm lượng, mô phỏng chặn tự phát, lỗi player, dọn player, lưu tùy chọn, reduced motion và video local. Player bên ngoài được mock trong kiểm tra tự động; kiểm tra website thật bổ sung cho luồng phát video.
