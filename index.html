@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100e19" />
+  <meta name="description" content="Mở rương miễn phí, khám phá 128 meme và xây bộ sưu tập của riêng bạn." />
+  <title>MYSTERY DROP 2026 — Mở Rương Nhân Phẩm</title>
+
+  <!-- Open Graph Preview cho Messenger, Zalo, Discord -->
+  <meta property="og:title" content="🎁 Bạn nhận được 1 Rương Nhân Phẩm Giới Hạn!" />
+  <meta property="og:description" content="Sự kiện 2026: Đập phong ấn mở khóa vật phẩm Thần Thoại (Bảo hiểm x10)." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/upgrade.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="flash-overlay" id="flashOverlay" aria-hidden="true"></div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <main class="shell">
+    <nav class="site-nav" aria-label="Điều hướng chính"><a class="brand" href="./">✳ <span>meme<span class="brand-light">vault</span><small>INTERNET CULTURE CLUB</small></span></a><a class="nav-link" href="#library">Khám phá bộ sưu tập ↗</a></nav>
+    <div class="page-heading"><span class="eyebrow">MỘT CHÚT MAY MẮN. RẤT NHIỀU TIẾNG CƯỜI.</span><h1>Mở rương.<br/>Nhận <em>vũ trụ meme.</em></h1><p>Nhân phẩm có thể hên xui. Niềm vui thì luôn có.</p></div>
+    <div class="play-layout">
+    <aside class="intro-panel"><span class="eyebrow">THE ORIGINAL MEME DROP</span><h2>Nhỏ một cú chạm.<br/>Lớn một cú <span>plot twist.</span></h2><p>Từ huyền thoại Rickroll đến chiếc mèo đang xoay trong đầu bạn. Bộ sưu tập internet đang chờ được mở khóa.</p><div class="sticker-cloud" aria-hidden="true"><span>🐸</span><span>🗿</span><span>🐱</span><b>much luck.<br/>very wow.</b></div><div class="intro-stats"><div><strong>128</strong><span>meme để khám phá</span></div><div><strong>05</strong><span>cấp độ hiếm</span></div><div><strong>0đ</strong><span>100% miễn phí</span></div></div><p class="tiny-note">✦ Không đăng nhập · Tiến độ lưu trên thiết bị</p></aside>
+    <section class="card-panel" id="appPanel">
+      <!-- Top Navigation / Status -->
+      <header class="top-bar">
+        <div class="badge-group">
+          <span class="event-pill">🔥 MÙA 2026</span>
+          <span class="pity-pill" id="pityBadge" title="Mỗi 10 lượt chắc chắn ra Thần Thoại">
+            ★ Bảo hiểm: <strong id="pityCount">0</strong>/10
+          </span>
+        </div>
+
+        <div class="control-group">
+          <button class="icon-btn" id="soundToggle" aria-pressed="false" type="button" aria-label="Bật/tắt âm thanh" title="Âm thanh">
+            🔊
+          </button>
+          <button class="pill-btn" id="openRatesBtn" type="button">
+            ⓘ Tỷ lệ
+          </button>
+        </div>
+      </header>
+
+      <!-- STAGE 1: RƯƠNG PHONG ẤN -->
+      <div class="view-stage active" id="chestStageView">
+        <div class="title-block">
+          <span class="eyebrow">HÔM NAY BẠN MAY MẮN ĐẾN ĐÂU?</span><h2>Rương nhân phẩm</h2>
+          <p class="subtitle" id="hintText">Chạm liên tục vào rương để phá 5 lớp phong ấn</p>
+        </div>
+
+        <button type="button" class="chest-arena" id="chestArena" aria-label="Đập khóa rương">
+          <div class="chest-ring ring-outer"></div>
+          <div class="chest-ring ring-inner"></div>
+          <div class="chest-aura" id="chestAura"></div>
+
+          <svg class="chest-svg" id="chestSvg" viewBox="0 0 220 220" aria-hidden="true">
+            <defs>
+              <linearGradient id="chestBody" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#4338ca" />
+                <stop offset="55%" stop-color="#1e1b4b" />
+                <stop offset="100%" stop-color="#0f172a" />
+              </linearGradient>
+              <linearGradient id="chestTrim" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fef08a" />
+                <stop offset="45%" stop-color="#f59e0b" />
+                <stop offset="100%" stop-color="#b45309" />
+              </linearGradient>
+              <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="45%" stop-color="#38bdf8" />
+                <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <!-- Đổ bóng đáy -->
+            <ellipse cx="110" cy="188" rx="68" ry="12" fill="rgba(0,0,0,0.55)" />
+
+            <!-- Thân rương -->
+            <rect x="34" y="96" width="152" height="84" rx="14" fill="url(#chestBody)" stroke="url(#chestTrim)" stroke-width="6" />
+            <!-- Nắp rương -->
+            <path d="M30 98 C30 48, 190 48, 190 98 Z" fill="url(#chestBody)" stroke="url(#chestTrim)" stroke-width="6" />
+            <!-- Đai ngang -->
+            <rect x="28" y="90" width="164" height="16" rx="6" fill="url(#chestTrim)" />
+            <!-- Đai dọc -->
+            <rect x="56" y="58" width="14" height="120" rx="3" fill="url(#chestTrim)" opacity="0.9" />
+            <rect x="150" y="58" width="14" height="120" rx="3" fill="url(#chestTrim)" opacity="0.9" />
+
+            <!-- Lõi khóa năng lượng -->
+            <circle cx="110" cy="98" r="30" fill="url(#coreGlow)" id="lockCoreGlow" />
+            <rect x="92" y="78" width="36" height="40" rx="10" fill="url(#chestTrim)" stroke="#78350f" stroke-width="2.5" />
+            <circle cx="110" cy="94" r="5.5" fill="#fef9c3" />
+            <path d="M107 97 L113 97 L115 109 L105 109 Z" fill="#fef9c3" />
+          </svg>
+
+          <!-- Số hit nảy lên khi bấm -->
+          <span class="hit-floater-layer" id="hitLayer"></span>
+        </button>
+
+        <div class="seal-meter" id="sealMeter" role="progressbar" aria-label="Phá phong ấn" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+          <div class="seal-track">
+            <div class="seal-fill" id="sealFill"></div>
+          </div>
+          <div class="seal-labels">
+            <span id="sealTierName">Phong ấn: Sơ Cấp</span>
+            <span id="sealCounter">0 / 5</span>
+          </div>
+        </div>
+
+        <button class="btn-primary" id="tapBtn" type="button">
+          ⚡ ĐẬP PHONG ẤN MỞ RƯƠNG
+        </button>
+      </div>
+
+      <!-- STAGE 2: THẺ BÀI MEME REVEAL (CÓ HIỆU ỨNG NGHIÊNG 3D) -->
+      <div class="view-stage" id="revealStageView">
+        <div class="holo-card-wrapper" id="holoWrapper">
+          <article class="meme-card" id="memeCard">
+            <div class="holo-glare" id="holoGlare"></div>
+
+            <div class="card-meta-top">
+              <span class="rarity-badge" id="rarityBadge">THẦN THOẠI</span>
+              <span class="card-code" id="cardCode">#01/128</span>
+            </div>
+
+            <div class="media-viewport" id="mediaViewport">
+              <canvas id="memeCanvas" width="480" height="270"></canvas>
+              <img id="customMediaImg" alt="Meme GIF" hidden />
+              <video id="customMediaVid" loop muted playsinline hidden></video>
+            </div>
+
+            <h2 class="meme-title" id="memeTitle" tabindex="-1">Tên Meme</h2>
+            <p class="meme-desc" id="memeDesc">Mô tả meme hài hước</p>
+          </article>
+        </div>
+
+        <div class="action-grid">
+          <a class="btn-secondary" id="clipLink" href="#" target="_blank" rel="noopener noreferrer">
+            🎬 Tìm / xem clip
+          </a>
+          <button class="btn-primary" id="nextSpinBtn" type="button">
+            🎲 Mở Rương Tiếp
+          </button>
+        </div>
+      </div>
+
+      <!-- BỘ SƯU TẬP 128 MEME (LƯU LOCALSTORAGE) -->
+      <footer class="dex-section" id="dexSection">
+        <div class="dex-header">
+          <span>🎒 Bộ Sưu Tập Đã Mở (<strong id="dexCount">0</strong>/128)</span>
+          <button class="text-btn" id="resetDexBtn" type="button">Làm mới</button>
+        </div>
+        <div class="dex-strip" id="dexStrip">
+          <span class="dex-empty">Chưa mở khóa vật phẩm nào...</span>
+        </div>
+      </footer>
+    <div class="preferences"><button type="button" class="pill-btn" id="motionToggle">Tạm dừng hiệu ứng</button><label for="volumeControl">Âm lượng <input id="volumeControl" type="range" min="0" max="100" value="35" /></label></div>
+    <p class="tiny-note">Phá 5 lớp phong ấn · Mỗi 10 lượt chắc chắn có Thần thoại</p>
+    </section></div>
+    <section class="library" id="library"><div class="library-heading"><div><span class="eyebrow">SƯU TẬP CẢ INTERNET</span><h2>Chiếc bảo tàng meme của bạn<span>.</span></h2></div><span id="libraryCount">128 meme</span></div><div class="library-tools"><label>Tìm meme<input type="search" id="memeSearch" placeholder="Thử: mèo, Doge, Rickroll…" /></label><label>Độ hiếm<select id="rarityFilter"><option value="all">Tất cả độ hiếm</option><option value="mythic">Thần thoại</option><option value="legendary">Huyền thoại</option><option value="epic">Sử thi</option><option value="rare">Hiếm</option><option value="common">Thường</option></select></label><label>Trạng thái<select id="ownedFilter"><option value="all">Tất cả meme</option><option value="owned">Đã mở khóa</option><option value="locked">Chưa mở khóa</option></select></label></div><progress id="collectionProgress" value="0" max="128" aria-label="Tiến độ bộ sưu tập"></progress><div class="library-grid" id="libraryGrid"></div><p id="libraryEmpty" hidden>Không tìm thấy meme. Thử từ khóa hoặc bộ lọc khác nhé.</p></section>
+    <footer class="site-footer"><span>✳ memevault / made for the plot.</span><span>Không phần thưởng tiền mặt. Chỉ có meme & niềm vui.</span></footer>
+    <p class="status-toast" id="statusMessage" role="status"></p>
+  </main>
+
+  <!-- MODAL TỶ LỆ RƠI -->
+  <dialog class="modal-backdrop" id="ratesModal" closedby="any" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h1 id="modalTitle">📊 Bảng Tỷ Lệ Rơi (128 Meme)</h1>
+        <button class="icon-btn" id="closeRatesBtn" autofocus type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div class="rate-list">
+        <div class="rate-item"><span class="dot mythic">★★★ THẦN THOẠI</span><span>0.5% (Bảo hiểm 10)</span></div>
+        <div class="rate-item"><span class="dot legendary">★★ HUYỀN THOẠI</span><span>4.5%</span></div>
+        <div class="rate-item"><span class="dot epic">★ SỬ THI</span><span>15.0%</span></div>
+        <div class="rate-item"><span class="dot rare">◆ HIẾM</span><span>35.0%</span></div>
+        <div class="rate-item"><span class="dot common">● THƯỜNG</span><span>45.0%</span></div>
+      </div>
+      <p class="modal-note">
+        Tỷ lệ trên áp dụng cho độ hiếm ở lượt thường. Lượt bảo hiểm và link ?first có thể thay đổi kết quả. Trong mỗi độ hiếm, ưu tiên meme chưa có.
+        Mẹo: Bấm vào bất kỳ thẻ nào trong <strong>Bộ Sưu Tập</strong> bên dưới để xem lại animation & nghe lại nhạc hiệu ứng!
+      </p>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

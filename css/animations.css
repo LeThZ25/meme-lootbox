@@ -1,0 +1,84 @@
+@keyframes stageIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes chestFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.panel-shake-light {
+  animation: shakeLight 0.25s ease-in-out;
+}
+
+.panel-shake-heavy {
+  animation: shakeHeavy 0.28s ease-in-out;
+}
+
+@keyframes shakeLight {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-5px, 3px) rotate(-1deg); }
+  50% { transform: translate(5px, -3px) rotate(1deg); }
+  75% { transform: translate(-3px, -2px); }
+}
+
+@keyframes shakeHeavy {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-9px, 5px) rotate(-2.2deg); }
+  40% { transform: translate(9px, -5px) rotate(2.2deg); }
+  60% { transform: translate(-7px, -4px) rotate(-1.5deg); }
+  80% { transform: translate(7px, 4px) rotate(1.5deg); }
+}
+
+.hit-float {
+  position: absolute;
+  font-size: 15px;
+  font-weight: 900;
+  color: #fde047;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+  pointer-events: none;
+  animation: floatDamage 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes floatDamage {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -56px) scale(1.25);
+  }
+}
+
+.card-reveal-pop {
+  animation: cardFlipPop 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes cardFlipPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.55) rotateY(75deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotateY(0deg);
+  }
+}
